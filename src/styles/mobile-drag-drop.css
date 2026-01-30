@@ -1,0 +1,278 @@
+/* Mobile Drag and Drop Enhancements */
+
+/* Touch-friendly drag and drop styles */
+@media (hover: none) and (pointer: coarse) {
+  /* Enhanced touch targets for draggable elements */
+  .element-item {
+    min-height: 56px;
+    padding: var(--space-md) var(--space-lg);
+    border-radius: 12px;
+    touch-action: manipulation;
+  }
+  
+  .element-item:active {
+    transform: scale(0.98);
+    transition: transform 0.1s ease;
+  }
+  
+  /* Visual feedback for touch drag */
+  .element-item.touch-dragging {
+    opacity: 0.8;
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 8px 24px var(--shadow-color);
+    z-index: 1000;
+    border-color: var(--accent-color);
+    background-color: var(--hover-bg);
+  }
+  
+  /* Enhanced drop zones for touch */
+  .drop-zone-touch {
+    min-height: 80px;
+    padding: var(--space-xl);
+    border: 3px dashed var(--accent-color);
+    border-radius: 16px;
+    background-color: rgba(59, 130, 246, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.125rem;
+    font-weight: 500;
+    color: var(--accent-color);
+    margin: var(--space-md) 0;
+    transition: all 0.2s ease;
+  }
+  
+  .drop-zone-touch.active {
+    background-color: rgba(59, 130, 246, 0.1);
+    border-color: var(--success-color);
+    color: var(--success-color);
+    transform: scale(1.02);
+  }
+  
+  .drop-zone-touch::before {
+    content: "📱 ";
+    font-size: 1.5rem;
+    margin-right: var(--space-sm);
+  }
+  
+  /* Touch drag preview enhancements */
+  .touch-drag-preview {
+    position: fixed;
+    pointer-events: none;
+    z-index: 1001;
+    transform: scale(1.1) rotate(-3deg);
+    opacity: 0.9;
+    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.3));
+  }
+  
+  /* Long press indication */
+  .element-item.long-press-active {
+    animation: longPressIndication 0.6s ease-out;
+  }
+  
+  @keyframes longPressIndication {
+    0% {
+      transform: scale(1);
+      box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.4);
+    }
+    50% {
+      transform: scale(1.02);
+      box-shadow: 0 0 0 8px rgba(59, 130, 246, 0.2);
+    }
+    100% {
+      transform: scale(1);
+      box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
+    }
+  }
+  
+  /* Touch-friendly form element manipulation */
+  .form-element-touch {
+    position: relative;
+    padding: var(--space-md);
+    border-radius: 8px;
+    touch-action: manipulation;
+  }
+  
+  .form-element-touch::after {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    right: -8px;
+    bottom: -8px;
+    border-radius: 12px;
+    pointer-events: none;
+    transition: all 0.2s ease;
+  }
+  
+  .form-element-touch.selected::after {
+    border: 2px solid var(--accent-color);
+    background-color: rgba(59, 130, 246, 0.05);
+  }
+  
+  /* Touch drag handles */
+  .touch-drag-handle {
+    position: absolute;
+    top: var(--space-xs);
+    right: var(--space-xs);
+    width: 32px;
+    height: 32px;
+    background-color: var(--accent-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1rem;
+    cursor: grab;
+    opacity: 0.8;
+    transition: all 0.2s ease;
+    touch-action: manipulation;
+  }
+  
+  .touch-drag-handle:active {
+    cursor: grabbing;
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  
+  .touch-drag-handle::before {
+    content: "⋮⋮";
+    font-weight: bold;
+    line-height: 0.8;
+    letter-spacing: -2px;
+  }
+  
+  /* Haptic feedback simulation */
+  .haptic-feedback {
+    animation: hapticPulse 0.1s ease-out;
+  }
+  
+  @keyframes hapticPulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+    100% { transform: scale(1); }
+  }
+  
+  /* Touch-friendly reordering */
+  .reorder-touch-zone {
+    min-height: 60px;
+    background-color: rgba(59, 130, 246, 0.05);
+    border: 2px dashed var(--accent-color);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: var(--space-sm) 0;
+    font-size: 0.875rem;
+    color: var(--accent-color);
+    opacity: 0;
+    transform: scaleY(0);
+    transition: all 0.2s ease;
+  }
+  
+  .reorder-touch-zone.active {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+  
+  .reorder-touch-zone::before {
+    content: "↕️ Drop here to reorder";
+    font-weight: 500;
+  }
+}
+
+/* Landscape orientation optimizations */
+@media (hover: none) and (pointer: coarse) and (orientation: landscape) {
+  .element-item {
+    min-height: 48px;
+    padding: var(--space-sm) var(--space-md);
+  }
+  
+  .drop-zone-touch {
+    min-height: 60px;
+    padding: var(--space-lg);
+  }
+  
+  .touch-drag-handle {
+    width: 28px;
+    height: 28px;
+    font-size: 0.875rem;
+  }
+}
+
+/* High DPI touch screens */
+@media (hover: none) and (pointer: coarse) and (-webkit-min-device-pixel-ratio: 2) {
+  .element-item {
+    border-width: 1.5px;
+  }
+  
+  .drop-zone-touch {
+    border-width: 2.5px;
+  }
+  
+  .touch-drag-handle {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Accessibility for touch devices */
+@media (hover: none) and (pointer: coarse) {
+  /* Ensure focus indicators are visible on touch */
+  .element-item:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+  
+  /* Larger tap targets for accessibility */
+  .touch-accessible {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* High contrast mode adjustments for touch */
+  [data-theme="high-contrast"] .element-item {
+    border-width: 3px;
+  }
+  
+  [data-theme="high-contrast"] .drop-zone-touch {
+    border-width: 4px;
+  }
+  
+  [data-theme="high-contrast"] .touch-drag-handle {
+    border: 2px solid var(--border-color);
+  }
+}
+
+/* RTL support for touch drag and drop */
+[dir="rtl"] .touch-drag-handle {
+  right: auto;
+  left: var(--space-xs);
+}
+
+[dir="rtl"] .drop-zone-touch::before {
+  margin-right: 0;
+  margin-left: var(--space-sm);
+}
+
+/* Reduced motion for touch devices */
+@media (hover: none) and (pointer: coarse) and (prefers-reduced-motion: reduce) {
+  .element-item.touch-dragging {
+    transform: none;
+    transition: none;
+  }
+  
+  .long-press-active {
+    animation: none;
+  }
+  
+  .haptic-feedback {
+    animation: none;
+  }
+  
+  .touch-drag-preview {
+    transform: none;
+    filter: none;
+  }
+}

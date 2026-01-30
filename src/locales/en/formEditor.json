@@ -1,0 +1,252 @@
+{
+  "formEditor": {
+    "untitledForm": "Untitled Form",
+    "formNotFound": "Form not found",
+    "saveError": "Failed to save form",
+    "unsavedChanges": "You have unsaved changes. Are you sure you want to leave?",
+    "backToForms": "Back to Forms",
+    "formNamePlaceholder": "Enter form name",
+    "editMode": "Edit",
+    "previewMode": "Preview",
+    "previewInModal": "Preview in Modal",
+    "settings": "Settings",
+    "publish": "Publish",
+    "widgets": "Widgets",
+    "properties": "Properties",
+    "expandProperties": "Expand Properties",
+    "collapseProperties": "Collapse Properties",
+    "desktopView": "Desktop",
+    "tabletView": "Tablet",
+    "mobileView": "Mobile",
+    "exitPreview": "Exit Preview",
+    "noElementSelected": "No Element Selected",
+    "selectElementToEdit": "Select an element from the canvas to edit its properties",
+    "elementCount": "{{count}} elements",
+    "clearForm": "Clear Form",
+    "confirmClearForm": "Are you sure you want to clear all form elements?",
+    "dropHere": "Drop element here",
+    "formSubmitted": "Form submitted successfully",
+    "undo": "Undo",
+    "redo": "Redo",
+    "keyboardShortcuts": "Keyboard Shortcuts",
+    "themeCustomization": "Theme Customization",
+    "defaultSuccessMessage": "Thank you for your submission!",
+    "emptyCanvas": {
+      "title": "Start Building Your Form",
+      "description": "Drag elements from the library to create your form",
+      "dragInstruction": "Drag elements from the left panel to get started"
+    },
+    "sections": {
+      "general": "General",
+      "styling": "Styling", 
+      "validation": "Validation"
+    },
+    "properties": {
+      "label": "Label",
+      "placeholder": "Placeholder",
+      "required": "Required",
+      "options": "Options",
+      "width": "Width",
+      "alignment": "Alignment",
+      "spacing": "Spacing",
+      "color": "Color"
+    },
+    "width": {
+      "full": "Full Width",
+      "half": "Half Width",
+      "third": "Third Width"
+    },
+    "alignment": {
+      "left": "Left",
+      "center": "Center",
+      "right": "Right"
+    },
+    "spacing": {
+      "compact": "Compact",
+      "normal": "Normal",
+      "spacious": "Spacious"
+    },
+    "validation": {
+      "quickPatterns": "Quick Patterns",
+      "required": "Required",
+      "email": "Email",
+      "phone": "Phone",
+      "url": "URL",
+      "minLength": "Minimum Length",
+      "maxLength": "Maximum Length",
+      "minValue": "Minimum Value",
+      "maxValue": "Maximum Value",
+      "regex": "Custom Pattern",
+      "customMessage": "Custom Error Message",
+      "messagePlaceholder": "Enter custom error message",
+      "regexLabel": "Regular Expression",
+      "regexPlaceholder": "Enter regex pattern",
+      "regexExamples": "Examples: ^[A-Z]+$ (uppercase only), \\d{3}-\\d{3}-\\d{4} (phone format)",
+      "minLengthLabel": "Minimum Characters",
+      "maxLengthLabel": "Maximum Characters",
+      "minValueLabel": "Minimum Value",
+      "maxValueLabel": "Maximum Value",
+      "minLengthPlaceholder": "e.g. 3",
+      "maxLengthPlaceholder": "e.g. 100",
+      "minValuePlaceholder": "e.g. 0",
+      "maxValuePlaceholder": "e.g. 100",
+      "messages": {
+        "required": "This field is required",
+        "email": "Please enter a valid email address",
+        "phone": "Please enter a valid phone number",
+        "url": "Please enter a valid URL",
+        "minLength": "Must be at least {{value}} characters",
+        "maxLength": "Must be no more than {{value}} characters",
+        "minValue": "Must be at least {{value}}",
+        "maxValue": "Must be no more than {{value}}",
+        "regex": "Please enter a valid value"
+      },
+      "errors": {
+        "labelRequired": "Label is required",
+        "labelTooLong": "Label must be 100 characters or less",
+        "placeholderTooLong": "Placeholder must be 200 characters or less",
+        "optionsRequired": "At least one option is required",
+        "emptyOption": "Options cannot be empty",
+        "duplicateOptions": "Options must be unique",
+        "invalidRuleValue": "Rule value must be a positive number",
+        "invalidRegex": "Invalid regular expression"
+      },
+      "defaultMessage": "Please enter a valid value"
+    },
+    "addValidationRule": "Add Validation Rule",
+    "removeValidationRule": "Remove Validation Rule",
+    "addOption": "Add Option",
+    "removeOption": "Remove Option",
+    "newOption": "Option {{number}}",
+    "searchElements": "Search elements...",
+    "noElementsFound": "No elements found",
+    "dragHint": "Drag elements to the canvas or click to add",
+    "categories": {
+      "basic": "Basic Elements",
+      "choice": "Choice Elements", 
+      "advanced": "Advanced Elements",
+      "business": "Business Elements"
+    },
+    "elements": {
+      "text-field": {
+        "label": "Text Field",
+        "description": "Single line text input",
+        "defaultLabel": "Text Field",
+        "defaultPlaceholder": "Enter text..."
+      },
+      "text-area": {
+        "label": "Text Area",
+        "description": "Multi-line text input",
+        "defaultLabel": "Text Area",
+        "defaultPlaceholder": "Enter your message..."
+      },
+      "select": {
+        "label": "Dropdown",
+        "description": "Dropdown selection",
+        "defaultLabel": "Select Option",
+        "defaultPlaceholder": "Choose an option..."
+      },
+      "single-choice": {
+        "label": "Radio Buttons",
+        "description": "Single choice selection",
+        "defaultLabel": "Choose One",
+        "defaultPlaceholder": ""
+      },
+      "multiple-choice": {
+        "label": "Checkboxes",
+        "description": "Multiple choice selection",
+        "defaultLabel": "Select All That Apply",
+        "defaultPlaceholder": ""
+      },
+      "button": {
+        "label": "Button",
+        "description": "Action button",
+        "defaultLabel": "Click Me",
+        "defaultPlaceholder": ""
+      },
+      "date": {
+        "label": "Date Picker",
+        "description": "Date selection",
+        "defaultLabel": "Select Date",
+        "defaultPlaceholder": "mm/dd/yyyy"
+      },
+      "file": {
+        "label": "File Upload",
+        "description": "File upload field",
+        "defaultLabel": "Upload File",
+        "defaultPlaceholder": "Choose file..."
+      },
+      "signature": {
+        "label": "Signature",
+        "description": "Digital signature pad",
+        "defaultLabel": "Signature",
+        "defaultPlaceholder": "Sign here..."
+      },
+      "switch": {
+        "label": "Switch",
+        "description": "Toggle switch",
+        "defaultLabel": "Enable Feature",
+        "defaultPlaceholder": ""
+      },
+      "toggle": {
+        "label": "Toggle",
+        "description": "Toggle button",
+        "defaultLabel": "Toggle Option",
+        "defaultPlaceholder": ""
+      },
+      "lead-capture": {
+        "label": "Lead Capture",
+        "description": "Lead information form",
+        "defaultLabel": "Contact Information",
+        "defaultPlaceholder": ""
+      },
+      "company": {
+        "label": "Company",
+        "description": "Company name field",
+        "defaultLabel": "Company Name",
+        "defaultPlaceholder": "Enter company name..."
+      },
+      "job-title": {
+        "label": "Job Title",
+        "description": "Job title field",
+        "defaultLabel": "Job Title",
+        "defaultPlaceholder": "Enter job title..."
+      },
+      "mobile-number": {
+        "label": "Mobile Number",
+        "description": "Mobile phone number",
+        "defaultLabel": "Mobile Number",
+        "defaultPlaceholder": "(555) 123-4567"
+      }
+    },
+    "export": {
+      "export": "Export",
+      "exportForm": "Export Form",
+      "downloadOptions": "Download Options",
+      "downloadDescription": "Download your form in various formats",
+      "shareOptions": "Share Options", 
+      "shareDescription": "Generate shareable links for your form",
+      "advancedOptions": "Advanced Options",
+      "advancedDescription": "Specialized export formats",
+      "exportJson": "Export as JSON",
+      "jsonDescription": "Complete form structure with all settings",
+      "exportHtml": "Export as HTML",
+      "htmlDescription": "Standalone HTML form with embedded styles",
+      "shareViewOnly": "Share View-Only Link",
+      "viewOnlyDescription": "Recipients can view but not edit the form",
+      "shareEditable": "Share Editable Link", 
+      "editableDescription": "Recipients can view and edit the form",
+      "exportStructureOnly": "Structure Only (JSON)",
+      "structureOnlyDescription": "Form structure without styling or validation",
+      "exportHtmlMinimal": "Minimal HTML",
+      "htmlMinimalDescription": "HTML form without embedded styles",
+      "processing": "Processing export...",
+      "successWithClipboard": "{{format}} exported and copied to clipboard",
+      "shareUrlCopied": "Shareable URL copied to clipboard",
+      "noFormToExport": "No form available to export",
+      "unknownError": "An unknown error occurred during export",
+      "clipboardError": "Failed to copy to clipboard",
+      "shareUrlError": "Failed to generate shareable URL"
+    }
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "search": "Buscar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "retry": "Reintentar",
+    "submit": "Enviar",
+    "close": "Cerrar",
+    "language": "Idioma"
+  },
+  "formList": {
+    "title": "Formularios",
+    "createForm": "Crear Formulario",
+    "createFirstForm": "Crear Tu Primer Formulario",
+    "noForms": "No se encontraron formularios",
+    "noFormsDescription": "Comienza creando tu primer formulario",
+    "searchPlaceholder": "Buscar formularios...",
+    "lastModified": "Última Modificación",
+    "created": "Creado",
+    "name": "Nombre",
+    "sortBy": "Ordenar por",
+    "elementCount": "{{count}} elemento",
+    "elementCount_plural": "{{count}} elementos",
+    "editForm": "Editar {{name}}",
+    "moreActions": "Más acciones",
+    "duplicate": "Duplicar",
+    "confirmDelete": "¿Estás seguro de que quieres eliminar '{{name}}'?",
+    "gridView": "Vista de cuadrícula",
+    "listView": "Vista de lista",
+    "status": {
+      "draft": "Borrador",
+      "published": "Publicado",
+      "archived": "Archivado"
+    }
+  },
+  "formEditor": {
+    "title": "Editor de Formularios",
+    "preview": "Vista Previa",
+    "edit": "Editar",
+    "editMode": "Modo de Edición",
+    "previewMode": "Modo de Vista Previa",
+    "previewInModal": "Vista Previa en Modal",
+    "exitPreview": "Salir de Vista Previa",
+    "build": "Construir",
+    "settings": "Configuración",
+    "publish": "Publicar",
+    "widgets": "Widgets",
+    "properties": "Propiedades",
+    "expandProperties": "Expandir Propiedades",
+    "collapseProperties": "Contraer Propiedades",
+    "untitledForm": "Formulario Sin Título",
+    "formNotFound": "Formulario no encontrado",
+    "saveError": "Error al guardar el formulario",
+    "backToForms": "Volver a Formularios",
+    "formNamePlaceholder": "Ingresa el nombre del formulario",
+    "desktopView": "Vista de escritorio",
+    "tabletView": "Vista de tableta",
+    "mobileView": "Vista móvil",
+    "toggleSidebar": "Alternar barra lateral",
+    "unsavedChanges": "Tienes cambios sin guardar. ¿Estás seguro de que quieres salir?",
+    "defaultSuccessMessage": "¡Gracias por tu envío!",
+    "elementCount": "{{count}} elemento",
+    "elementCount_plural": "{{count}} elementos",
+    "clearForm": "Limpiar Formulario",
+    "confirmClearForm": "¿Estás seguro de que quieres limpiar todos los elementos?",
+    "formPreview": "Vista previa del formulario",
+    "formEditor": "Editor de formularios",
+    "formSubmitted": "Formulario enviado exitosamente",
+    "dropHere": "Suelta el elemento aquí",
+    "searchElements": "Buscar elementos...",
+    "noElementsFound": "No se encontraron elementos",
+    "dragHint": "Arrastra elementos al lienzo del formulario o haz clic para agregar",
+    "dragElementLabel": "Arrastra el elemento {{element}} al formulario o haz clic para agregar",
+    "noElementSelected": "Ningún Elemento Seleccionado",
+    "selectElementToEdit": "Selecciona un elemento para editar sus propiedades",
+    "selectPlaceholder": "Selecciona una opción",
+    "clearSignature": "Limpiar",
+    "newOption": "Opción {{number}}",
+    "removeOption": "Eliminar opción",
+    "addOption": "Agregar Opción",
+    "removeValidationRule": "Eliminar regla de validación",
+    "addValidationRule": "Agregar Regla de Validación",
+    "emptyCanvas": {
+      "title": "Comienza a Construir Tu Formulario",
+      "description": "Agrega elementos desde la barra lateral para crear tu formulario",
+      "dragInstruction": "Arrastra elementos desde el panel izquierdo o haz clic para agregarlos"
+    },
+    "elements": {
+      "text-field": {
+        "label": "Campo de Texto",
+        "description": "Entrada de texto de una sola línea",
+        "defaultLabel": "Campo de Texto",
+        "defaultPlaceholder": "Ingresa texto"
+      },
+      "text-area": {
+        "label": "Área de Texto",
+        "description": "Entrada de texto de múltiples líneas",
+        "defaultLabel": "Área de Texto",
+        "defaultPlaceholder": "Ingresa tu mensaje"
+      },
+      "select": {
+        "label": "Lista Desplegable",
+        "description": "Seleccionar de opciones desplegables",
+        "defaultLabel": "Seleccionar Opción",
+        "defaultPlaceholder": "Elige una opción"
+      },
+      "single-choice": {
+        "label": "Botones de Radio",
+        "description": "Elegir una opción",
+        "defaultLabel": "Elige Uno",
+        "defaultPlaceholder": ""
+      },
+      "multiple-choice": {
+        "label": "Casillas de Verificación",
+        "description": "Seleccionar múltiples opciones",
+        "defaultLabel": "Selecciona Todas las que Apliquen",
+        "defaultPlaceholder": ""
+      },
+      "button": {
+        "label": "Botón",
+        "description": "Elemento de botón clicable",
+        "defaultLabel": "Haz Clic Aquí",
+        "defaultPlaceholder": ""
+      },
+      "date": {
+        "label": "Selector de Fecha",
+        "description": "Seleccionar una fecha",
+        "defaultLabel": "Seleccionar Fecha",
+        "defaultPlaceholder": ""
+      },
+      "file": {
+        "label": "Subir Archivo",
+        "description": "Subir archivos",
+        "defaultLabel": "Subir Archivo",
+        "defaultPlaceholder": ""
+      },
+      "signature": {
+        "label": "Firma",
+        "description": "Panel de firma digital",
+        "defaultLabel": "Firma",
+        "defaultPlaceholder": ""
+      },
+      "switch": {
+        "label": "Interruptor",
+        "description": "Control de interruptor",
+        "defaultLabel": "Interruptor",
+        "defaultPlaceholder": ""
+      },
+      "toggle": {
+        "label": "Alternar",
+        "description": "Control de alternancia",
+        "defaultLabel": "Alternar",
+        "defaultPlaceholder": ""
+      },
+      "lead-capture": {
+        "label": "Captura de Leads",
+        "description": "Capturar información de leads",
+        "defaultLabel": "Captura de Leads",
+        "defaultPlaceholder": ""
+      },
+      "company": {
+        "label": "Empresa",
+        "description": "Campo de nombre de empresa",
+        "defaultLabel": "Empresa",
+        "defaultPlaceholder": "Ingresa el nombre de la empresa"
+      },
+      "job-title": {
+        "label": "Título del Trabajo",
+        "description": "Campo de título del trabajo",
+        "defaultLabel": "Título del Trabajo",
+        "defaultPlaceholder": "Ingresa el título del trabajo"
+      },
+      "mobile-number": {
+        "label": "Número Móvil",
+        "description": "Número de teléfono móvil",
+        "defaultLabel": "Número Móvil",
+        "defaultPlaceholder": "Ingresa el número móvil"
+      }
+    },
+    "categories": {
+      "basic": "Elementos Básicos",
+      "choice": "Elementos de Elección",
+      "advanced": "Elementos Avanzados",
+      "business": "Elementos de Negocio"
+    },
+    "sections": {
+      "general": "General",
+      "styling": "Estilo",
+      "validation": "Validación"
+    },
+    "properties": {
+      "label": "Etiqueta",
+      "placeholder": "Marcador de Posición",
+      "required": "Requerido",
+      "options": "Opciones",
+      "width": "Ancho",
+      "alignment": "Alineación",
+      "spacing": "Espaciado",
+      "color": "Color"
+    },
+    "width": {
+      "full": "Ancho Completo",
+      "half": "Medio Ancho",
+      "third": "Un Tercio"
+    },
+    "alignment": {
+      "left": "Izquierda",
+      "center": "Centro",
+      "right": "Derecha"
+    },
+    "spacing": {
+      "compact": "Compacto",
+      "normal": "Normal",
+      "spacious": "Espacioso"
+    },
+    "validation": {
+      "required": "Requerido",
+      "email": "Correo Electrónico",
+      "phone": "Teléfono",
+      "url": "URL",
+      "minLength": "Longitud Mínima",
+      "maxLength": "Longitud Máxima",
+      "minValue": "Valor Mínimo",
+      "maxValue": "Valor Máximo",
+      "regex": "Patrón Personalizado",
+      "defaultMessage": "Este campo es requerido",
+      "messagePlaceholder": "Ingresa mensaje de validación",
+      "minLengthPlaceholder": "Caracteres mínimos",
+      "maxLengthPlaceholder": "Caracteres máximos",
+      "minValuePlaceholder": "Valor mínimo",
+      "maxValuePlaceholder": "Valor máximo",
+      "regexPlaceholder": "Patrón de expresión regular",
+      "quickPatterns": "Patrones Rápidos",
+      "customMessage": "Mensaje de Error Personalizado",
+      "minLengthLabel": "Longitud Mínima",
+      "maxLengthLabel": "Longitud Máxima",
+      "minValueLabel": "Valor Mínimo",
+      "maxValueLabel": "Valor Máximo",
+      "regexLabel": "Expresión Regular",
+      "regexExamples": "Ejemplos: ^[A-Z]{2,3}$ (2-3 letras mayúsculas), \\d{4} (4 dígitos)",
+      "messages": {
+        "required": "Este campo es requerido",
+        "email": "Por favor ingresa una dirección de correo válida",
+        "phone": "Por favor ingresa un número de teléfono válido",
+        "url": "Por favor ingresa una URL válida",
+        "minLength": "Debe tener al menos {{value}} caracteres",
+        "maxLength": "No debe tener más de {{value}} caracteres",
+        "minValue": "Debe ser al menos {{value}}",
+        "maxValue": "No debe ser más de {{value}}",
+        "regex": "Por favor ingresa un valor que coincida con el patrón requerido"
+      },
+      "indicators": {
+        "required": "Campo requerido",
+        "email": "Formato de correo requerido",
+        "phone": "Formato de número de teléfono",
+        "url": "Formato de URL requerido",
+        "minLength": "Mín {{value}} caracteres",
+        "maxLength": "Máx {{value}} caracteres",
+        "minValue": "Valor mín {{value}}",
+        "maxValue": "Valor máx {{value}}",
+        "regex": "Patrón personalizado requerido"
+      },
+      "errors": {
+        "labelRequired": "La etiqueta es requerida",
+        "labelTooLong": "La etiqueta debe tener 100 caracteres o menos",
+        "placeholderTooLong": "El marcador de posición debe tener 200 caracteres o menos",
+        "optionsRequired": "Se requiere al menos una opción",
+        "emptyOption": "Las opciones no pueden estar vacías",
+        "duplicateOptions": "Las opciones deben ser únicas",
+        "invalidRuleValue": "El valor de la regla debe ser un número positivo",
+        "invalidRegex": "Patrón de expresión regular inválido"
+      }
+    },
+    "export": {
+      "export": "Exportar",
+      "exportForm": "Exportar Formulario",
+      "noFormToExport": "No hay formulario disponible para exportar",
+      "processing": "Procesando exportación...",
+      "successWithClipboard": "¡{{format}} exportado exitosamente y copiado al portapapeles!",
+      "unknownError": "Ocurrió un error desconocido durante la exportación",
+      "clipboardError": "Error al copiar al portapapeles",
+      "shareUrlCopied": "¡URL compartible copiada al portapapeles!",
+      "shareUrlError": "Error al generar URL compartible",
+      "downloadOptions": "Opciones de Descarga",
+      "downloadDescription": "Exporta tu formulario como un archivo que puedes guardar y usar en otro lugar.",
+      "shareOptions": "Opciones de Compartir",
+      "shareDescription": "Genera enlaces compartibles que otros pueden usar para ver o editar tu formulario.",
+      "advancedOptions": "Opciones Avanzadas",
+      "advancedDescription": "Opciones de exportación especializadas para desarrolladores y usuarios avanzados.",
+      "exportJson": "Exportar como JSON",
+      "jsonDescription": "Estructura completa del formulario con todas las configuraciones, estilos y reglas de validación.",
+      "exportHtml": "Exportar como HTML",
+      "htmlDescription": "Archivo HTML independiente con estilos integrados y validación JavaScript.",
+      "shareViewOnly": "Compartir Enlace de Solo Lectura",
+      "viewOnlyDescription": "Genera un enlace que permite a otros ver tu formulario sin editarlo.",
+      "shareEditable": "Compartir Enlace Editable",
+      "editableDescription": "Genera un enlace que permite a otros ver y editar tu formulario.",
+      "exportStructureOnly": "Exportar Solo Estructura",
+      "structureOnlyDescription": "Exportación JSON con solo la estructura del formulario, sin estilos ni validación.",
+      "exportHtmlMinimal": "Exportar HTML (Mínimo)",
+      "htmlMinimalDescription": "Exportación HTML con validación pero sin estilos personalizados."
+    }
+  },
+  "accessibility": {
+    "skipToContent": "Saltar al contenido principal",
+    "dragToReorder": "Arrastrar para reordenar",
+    "selectElement": "Seleccionar elemento",
+    "deleteElement": "Eliminar elemento"
+  }
+}

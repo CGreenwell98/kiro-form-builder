@@ -1,0 +1,400 @@
+.form-element-wrapper {
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.form-element-wrapper.selected {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.form-element-wrapper.dragging {
+  opacity: 0.5;
+  transform: rotate(2deg);
+}
+
+.form-element-wrapper.full {
+  width: 100%;
+}
+
+.form-element-wrapper.half {
+  width: 50%;
+}
+
+.form-element-wrapper.third {
+  width: 33.333%;
+}
+
+.drop-indicator-line {
+  position: absolute;
+  top: -2px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: var(--focus-ring);
+  border-radius: 2px;
+  z-index: 5;
+}
+
+.form-element {
+  padding: var(--space-sm);
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.form-element-wrapper:hover .form-element {
+  background-color: var(--hover-bg);
+}
+
+.form-element-label {
+  display: block;
+  margin-bottom: var(--space-xs);
+  font-weight: 500;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+}
+
+.required-indicator {
+  color: var(--error-color);
+  margin-left: var(--space-xs);
+}
+
+.form-element-input-wrapper {
+  position: relative;
+}
+
+.form-element-input {
+  width: 100%;
+  padding: var(--space-sm);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  transition: border-color 0.2s ease;
+}
+
+/* Real-time property updates */
+.form-element-input {
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form-element-input:focus {
+  outline: none;
+  border-color: var(--focus-color, var(--focus-ring));
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* Custom color support */
+.form-element-wrapper[data-element-type="button"] .form-button {
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.form-element-wrapper[data-element-type="signature"] .signature-canvas {
+  transition: border-color 0.2s ease;
+}
+
+.form-element-wrapper[data-element-type="signature"] .clear-signature {
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+/* Radio and checkbox accent color support */
+.radio-option input[type="radio"],
+.checkbox-option input[type="checkbox"] {
+  transition: accent-color 0.2s ease;
+}
+
+/* Element color theming */
+.form-element-wrapper {
+  --element-color: #007bff;
+}
+
+.form-element-input:focus {
+  border-color: var(--element-color);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--element-color) 20%, transparent);
+}
+
+.form-element-input.full {
+  width: 100%;
+}
+
+.form-element-input.half {
+  width: 100%;
+}
+
+.form-element-input.third {
+  width: 100%;
+}
+
+/* Specific element styles */
+.radio-group,
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.radio-option,
+.checkbox-option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  cursor: pointer;
+  padding: var(--space-xs);
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.radio-option:hover,
+.checkbox-option:hover {
+  background-color: var(--hover-bg);
+}
+
+.radio-option input,
+.checkbox-option input {
+  margin: 0;
+}
+
+.form-button {
+  background-color: var(--accent-color);
+  color: var(--primary-color);
+  border: none;
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.form-button:hover:not(:disabled) {
+  background-color: var(--warning-color);
+}
+
+.form-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.signature-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.signature-canvas {
+  border-radius: 4px;
+  background-color: var(--bg-primary);
+}
+
+.signature-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.clear-signature {
+  background: none;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.75rem;
+  transition: all 0.2s ease;
+}
+
+.clear-signature:hover {
+  background-color: var(--hover-bg);
+  color: var(--text-primary);
+}
+
+.validation-messages {
+  margin-top: var(--space-xs);
+}
+
+.validation-message {
+  color: var(--error-color);
+  font-size: 0.75rem;
+  margin-bottom: var(--space-xs);
+}
+
+.validation-indicators {
+  margin-top: var(--space-xs);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.validation-indicator {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-sm);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.validation-indicator.required {
+  background-color: rgba(239, 68, 68, 0.1);
+  border-color: var(--error-color);
+  color: var(--error-color);
+}
+
+.validation-indicator.email,
+.validation-indicator.phone,
+.validation-indicator.url {
+  background-color: rgba(59, 130, 246, 0.1);
+  border-color: var(--focus-ring);
+  color: var(--focus-ring);
+}
+
+.validation-indicator.min-length,
+.validation-indicator.max-length,
+.validation-indicator.min-value,
+.validation-indicator.max-value {
+  background-color: rgba(245, 158, 11, 0.1);
+  border-color: var(--warning-color);
+  color: var(--warning-color);
+}
+
+.validation-indicator.regex {
+  background-color: rgba(139, 92, 246, 0.1);
+  border-color: #8b5cf6;
+  color: #8b5cf6;
+}
+
+.indicator-icon {
+  font-size: 0.875rem;
+  line-height: 1;
+}
+
+.indicator-text {
+  font-weight: 500;
+}
+
+.element-controls {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  display: flex;
+  gap: var(--space-xs);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  z-index: 10;
+}
+
+.form-element-wrapper.selected .element-controls {
+  opacity: 1;
+}
+
+.control-btn {
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--bg-card);
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  box-shadow: 0 2px 4px var(--shadow-color);
+  transition: all 0.2s ease;
+}
+
+.control-btn:hover {
+  background-color: var(--hover-bg);
+  color: var(--text-primary);
+  transform: scale(1.1);
+}
+
+.move-btn {
+  cursor: grab;
+}
+
+.move-btn:active {
+  cursor: grabbing;
+}
+
+.delete-btn:hover {
+  background-color: var(--error-color);
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .form-element-wrapper.half,
+  .form-element-wrapper.third {
+    width: 100%;
+  }
+  
+  .element-controls {
+    position: static;
+    opacity: 1;
+    justify-content: flex-end;
+    margin-top: var(--space-sm);
+  }
+  
+  .control-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 1rem;
+  }
+}
+
+/* RTL Support */
+[dir="rtl"] .required-indicator {
+  margin-left: 0;
+  margin-right: var(--space-xs);
+}
+
+[dir="rtl"] .element-controls {
+  right: auto;
+  left: -10px;
+}
+
+[dir="rtl"] .signature-actions {
+  justify-content: flex-start;
+}
+
+/* High Contrast Theme */
+[data-theme="high-contrast"] .form-element-input {
+  border-width: 2px;
+}
+
+[data-theme="high-contrast"] .form-element-wrapper.selected {
+  outline-width: 3px;
+}
+
+/* Accessibility */
+.form-element-input:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.control-btn:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .form-element-wrapper,
+  .form-element,
+  .control-btn {
+    transition: none;
+  }
+  
+  .form-element-wrapper.dragging {
+    transform: none;
+  }
+  
+  .control-btn:hover {
+    transform: none;
+  }
+}

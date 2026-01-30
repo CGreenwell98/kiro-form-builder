@@ -1,0 +1,447 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "dismiss": "Dismiss",
+    "delete": "Delete",
+    "deleting": "Deleting...",
+    "duplicate": "Duplicate",
+    "duplicating": "Duplicating...",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "retry": "Retry",
+    "submit": "Submit",
+    "close": "Close",
+    "language": "Language",
+    "confirm": "Confirm"
+  },
+  "formList": {
+    "title": "Forms",
+    "createForm": "Create Form",
+    "createFirstForm": "Create Your First Form",
+    "createNewForm": "Create New Form",
+    "newForm": "New Form",
+    "noForms": "No forms found",
+    "noFormsDescription": "Get started by creating your first form",
+    "searchPlaceholder": "Search forms...",
+    "lastModified": "Last Modified",
+    "created": "Created",
+    "name": "Name",
+    "sortBy": "Sort by",
+    "elementCount": "{{count}} element",
+    "elementCount_plural": "{{count}} elements",
+    "editForm": "Edit {{name}}",
+    "moreActions": "More actions",
+    "duplicate": "Duplicate",
+    "confirmDelete": "Are you sure you want to delete '{{name}}'?",
+    "gridView": "Grid view",
+    "listView": "List view",
+    "status": {
+      "draft": "Draft",
+      "published": "Published",
+      "archived": "Archived"
+    },
+    "accessibility": {
+      "skipToMain": "Skip to main content",
+      "createFormHelp": "Create a new form to get started",
+      "createNewFormFab": "Create new form - always available",
+      "searchAndFilter": "Search and filter forms",
+      "searchForms": "Search forms",
+      "searchHelp": "Type to search forms by name",
+      "sortBy": "Sort forms by",
+      "sortHelp": "Change the order of forms in the list",
+      "filterByStatus": "Filter forms by status",
+      "filterHelp": "Show only {{status}} forms",
+      "viewMode": "View mode",
+      "gridView": "Switch to grid view",
+      "listView": "Switch to list view",
+      "resultsCount": "Showing {{count}} of {{total}} forms",
+      "formsList": "Forms list",
+      "formThumbnail": "Thumbnail for {{name}}",
+      "formStatus": "Status: {{status}}",
+      "elementCount": "{{count}} elements",
+      "lastModified": "Last modified {{date}}",
+      "editForm": "Edit {{name}}",
+      "moreActions": "More actions for {{name}}",
+      "formDeleted": "{{name}} has been deleted",
+      "deleteError": "Failed to delete form",
+      "formDuplicated": "Form has been duplicated successfully",
+      "duplicateError": "Failed to duplicate form"
+    }
+  },
+  "formEditor": {
+    "title": "Form Editor",
+    "preview": "Preview",
+    "edit": "Edit",
+    "editMode": "Edit Mode",
+    "previewMode": "Preview Mode",
+    "previewInModal": "Preview in Modal",
+    "exitPreview": "Exit Preview",
+    "build": "Build",
+    "settings": "Settings",
+    "publish": "Publish",
+    "widgets": "Widgets",
+    "properties": "Properties",
+    "expandProperties": "Expand Properties",
+    "collapseProperties": "Collapse Properties",
+    "untitledForm": "Untitled Form",
+    "formNotFound": "Form not found",
+    "saveError": "Failed to save form",
+    "backToForms": "Back to Forms",
+    "formNamePlaceholder": "Enter form name",
+    "desktopView": "Desktop view",
+    "tabletView": "Tablet view",
+    "mobileView": "Mobile view",
+    "toggleSidebar": "Toggle sidebar",
+    "unsavedChanges": "You have unsaved changes. Are you sure you want to leave?",
+    "defaultSuccessMessage": "Thank you for your submission!",
+    "elementCount": "{{count}} element",
+    "elementCount_plural": "{{count}} elements",
+    "clearForm": "Clear Form",
+    "confirmClearForm": "Are you sure you want to clear all elements?",
+    "formPreview": "Form preview",
+    "formEditor": "Form editor",
+    "formSubmitted": "Form submitted successfully",
+    "dropHere": "Drop element here",
+    "searchElements": "Search elements...",
+    "noElementsFound": "No elements found",
+    "dragHint": "Drag elements to the form canvas or click to add",
+    "dragElementLabel": "Drag {{element}} element to form or click to add",
+    "noElementSelected": "No Element Selected",
+    "selectElementToEdit": "Select an element to edit its properties",
+    "selectPlaceholder": "Select an option",
+    "clearSignature": "Clear",
+    "newOption": "Option {{number}}",
+    "removeOption": "Remove option",
+    "addOption": "Add Option",
+    "removeValidationRule": "Remove validation rule",
+    "addValidationRule": "Add Validation Rule",
+    "emptyCanvas": {
+      "title": "Start Building Your Form",
+      "description": "Add elements from the sidebar to create your form",
+      "dragInstruction": "Drag elements from the left panel or click to add them"
+    },
+    "elements": {
+      "text-field": {
+        "label": "Text Field",
+        "description": "Single line text input",
+        "defaultLabel": "Text Field",
+        "defaultPlaceholder": "Enter text"
+      },
+      "text-area": {
+        "label": "Text Area",
+        "description": "Multi-line text input",
+        "defaultLabel": "Text Area",
+        "defaultPlaceholder": "Enter your message"
+      },
+      "select": {
+        "label": "Dropdown",
+        "description": "Select from dropdown options",
+        "defaultLabel": "Select Option",
+        "defaultPlaceholder": "Choose an option"
+      },
+      "single-choice": {
+        "label": "Radio Buttons",
+        "description": "Choose one option",
+        "defaultLabel": "Choose One",
+        "defaultPlaceholder": ""
+      },
+      "multiple-choice": {
+        "label": "Checkboxes",
+        "description": "Select multiple options",
+        "defaultLabel": "Select All That Apply",
+        "defaultPlaceholder": ""
+      },
+      "button": {
+        "label": "Button",
+        "description": "Clickable button element",
+        "defaultLabel": "Click Me",
+        "defaultPlaceholder": ""
+      },
+      "date": {
+        "label": "Date Picker",
+        "description": "Select a date",
+        "defaultLabel": "Select Date",
+        "defaultPlaceholder": ""
+      },
+      "file": {
+        "label": "File Upload",
+        "description": "Upload files",
+        "defaultLabel": "Upload File",
+        "defaultPlaceholder": ""
+      },
+      "signature": {
+        "label": "Signature",
+        "description": "Digital signature pad",
+        "defaultLabel": "Signature",
+        "defaultPlaceholder": ""
+      },
+      "switch": {
+        "label": "Switch",
+        "description": "Toggle switch control",
+        "defaultLabel": "Switch",
+        "defaultPlaceholder": ""
+      },
+      "toggle": {
+        "label": "Toggle",
+        "description": "Toggle button control",
+        "defaultLabel": "Toggle",
+        "defaultPlaceholder": ""
+      },
+      "lead-capture": {
+        "label": "Lead Capture",
+        "description": "Capture lead information",
+        "defaultLabel": "Lead Capture",
+        "defaultPlaceholder": ""
+      },
+      "company": {
+        "label": "Company",
+        "description": "Company name field",
+        "defaultLabel": "Company",
+        "defaultPlaceholder": "Enter company name"
+      },
+      "job-title": {
+        "label": "Job Title",
+        "description": "Job title field",
+        "defaultLabel": "Job Title",
+        "defaultPlaceholder": "Enter job title"
+      },
+      "mobile-number": {
+        "label": "Mobile Number",
+        "description": "Mobile phone number",
+        "defaultLabel": "Mobile Number",
+        "defaultPlaceholder": "Enter mobile number"
+      }
+    },
+    "categories": {
+      "basic": "Basic Elements",
+      "choice": "Choice Elements",
+      "advanced": "Advanced Elements",
+      "business": "Business Elements"
+    },
+    "sections": {
+      "general": "General",
+      "styling": "Styling",
+      "validation": "Validation"
+    },
+    "properties": {
+      "label": "Label",
+      "placeholder": "Placeholder",
+      "required": "Required",
+      "options": "Options",
+      "width": "Width",
+      "alignment": "Alignment",
+      "spacing": "Spacing",
+      "color": "Color"
+    },
+    "width": {
+      "full": "Full Width",
+      "half": "Half Width",
+      "third": "One Third"
+    },
+    "alignment": {
+      "left": "Left",
+      "center": "Center",
+      "right": "Right"
+    },
+    "spacing": {
+      "compact": "Compact",
+      "normal": "Normal",
+      "spacious": "Spacious"
+    },
+    "validation": {
+      "required": "Required",
+      "email": "Email",
+      "phone": "Phone",
+      "url": "URL",
+      "minLength": "Minimum Length",
+      "maxLength": "Maximum Length",
+      "minValue": "Minimum Value",
+      "maxValue": "Maximum Value",
+      "regex": "Custom Pattern",
+      "defaultMessage": "This field is required",
+      "messagePlaceholder": "Enter validation message",
+      "minLengthPlaceholder": "Minimum characters",
+      "maxLengthPlaceholder": "Maximum characters",
+      "minValuePlaceholder": "Minimum value",
+      "maxValuePlaceholder": "Maximum value",
+      "regexPlaceholder": "Regular expression pattern",
+      "quickPatterns": "Quick Patterns",
+      "customMessage": "Custom Error Message",
+      "minLengthLabel": "Minimum Length",
+      "maxLengthLabel": "Maximum Length",
+      "minValueLabel": "Minimum Value",
+      "maxValueLabel": "Maximum Value",
+      "regexLabel": "Regular Expression",
+      "regexExamples": "Examples: ^[A-Z]{2,3}$ (2-3 uppercase letters), \\d{4} (4 digits)",
+      "messages": {
+        "required": "This field is required",
+        "email": "Please enter a valid email address",
+        "phone": "Please enter a valid phone number",
+        "url": "Please enter a valid URL",
+        "minLength": "Must be at least {{value}} characters long",
+        "maxLength": "Must be no more than {{value}} characters long",
+        "minValue": "Must be at least {{value}}",
+        "maxValue": "Must be no more than {{value}}",
+        "regex": "Please enter a value matching the required pattern"
+      },
+      "indicators": {
+        "required": "Required field",
+        "email": "Email format required",
+        "phone": "Phone number format",
+        "url": "URL format required",
+        "minLength": "Min {{value}} characters",
+        "maxLength": "Max {{value}} characters",
+        "minValue": "Min value {{value}}",
+        "maxValue": "Max value {{value}}",
+        "regex": "Custom pattern required"
+      },
+      "errors": {
+        "labelRequired": "Label is required",
+        "labelTooLong": "Label must be 100 characters or less",
+        "placeholderTooLong": "Placeholder must be 200 characters or less",
+        "optionsRequired": "At least one option is required",
+        "emptyOption": "Options cannot be empty",
+        "duplicateOptions": "Options must be unique",
+        "invalidRuleValue": "Rule value must be a positive number",
+        "invalidRegex": "Invalid regular expression pattern"
+      }
+    },
+    "export": {
+      "export": "Export",
+      "exportForm": "Export Form",
+      "noFormToExport": "No form available to export",
+      "processing": "Processing export...",
+      "successWithClipboard": "{{format}} exported successfully and copied to clipboard!",
+      "unknownError": "An unknown error occurred during export",
+      "clipboardError": "Failed to copy to clipboard",
+      "shareUrlCopied": "Shareable URL copied to clipboard!",
+      "shareUrlError": "Failed to generate shareable URL",
+      "downloadOptions": "Download Options",
+      "downloadDescription": "Export your form as a file that you can save and use elsewhere.",
+      "shareOptions": "Share Options",
+      "shareDescription": "Generate shareable links that others can use to view or edit your form.",
+      "advancedOptions": "Advanced Options",
+      "advancedDescription": "Specialized export options for developers and advanced users.",
+      "exportJson": "Export as JSON",
+      "jsonDescription": "Complete form structure with all settings, styling, and validation rules.",
+      "exportHtml": "Export as HTML",
+      "htmlDescription": "Standalone HTML file with embedded styling and JavaScript validation.",
+      "shareViewOnly": "Share View-Only Link",
+      "viewOnlyDescription": "Generate a link that allows others to view your form without editing.",
+      "shareEditable": "Share Editable Link",
+      "editableDescription": "Generate a link that allows others to view and edit your form.",
+      "exportStructureOnly": "Export Structure Only",
+      "structureOnlyDescription": "JSON export with only form structure, no styling or validation.",
+      "exportHtmlMinimal": "Export HTML (Minimal)",
+      "htmlMinimalDescription": "HTML export with validation but no custom styling."
+    }
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content",
+    "dragToReorder": "Drag to reorder",
+    "selectElement": "Select element",
+    "deleteElement": "Delete element"
+  },
+  "errorBoundary": {
+    "application": {
+      "title": "Application Error",
+      "message": "The application has encountered an unexpected error and cannot continue. Please try reloading the page or contact support if the problem persists."
+    },
+    "page": {
+      "title": "Page Error",
+      "message": "This page has encountered an error and cannot be displayed properly. You can try refreshing the page or return to the home page."
+    },
+    "component": {
+      "title": "Component Error",
+      "message": "The {{component}} component has encountered an error. Some functionality may not work properly, but you can continue using other parts of the application.",
+      "unknown": "unknown component"
+    },
+    "generic": {
+      "title": "Something went wrong",
+      "message": "An unexpected error has occurred. Please try again or contact support if the problem continues."
+    },
+    "actions": {
+      "retry": "Try Again",
+      "reloadPage": "Reload Page",
+      "goHome": "Go to Home",
+      "reportError": "Report Error"
+    },
+    "help": {
+      "retry": "Attempt to recover from the error by retrying the failed operation",
+      "reload": "Reload the entire page to start fresh",
+      "home": "Return to the home page to continue using the application",
+      "report": "Copy error details to clipboard for reporting to support"
+    },
+    "technicalDetails": "Technical Details",
+    "errorMessage": "Error Message",
+    "stackTrace": "Stack Trace",
+    "componentStack": "Component Stack",
+    "errorId": "Error ID"
+  },
+  "storageError": {
+    "announcements": {
+      "quotaExceeded": "Storage quota exceeded. Your data may not be saved properly.",
+      "unavailable": "Storage is currently unavailable. Working in temporary mode.",
+      "corruption": "Storage data corruption detected. Some data may be lost.",
+      "permissionDenied": "Storage access denied. Please check browser settings.",
+      "generic": "Storage error occurred. Some functionality may be limited."
+    },
+    "titles": {
+      "quotaExceeded": "Storage Full",
+      "unavailable": "Storage Unavailable",
+      "corruption": "Data Corruption",
+      "permissionDenied": "Storage Access Denied",
+      "generic": "Storage Error"
+    },
+    "messages": {
+      "quotaExceeded": "Your browser's storage is full. Please free up space or export your data to continue.",
+      "unavailable": "Browser storage is currently unavailable. You can continue working, but changes may not be saved.",
+      "corruption": "Some stored data appears to be corrupted. You may need to reset your data to continue.",
+      "permissionDenied": "The browser is blocking access to storage. Please check your privacy settings.",
+      "generic": "A storage error has occurred. Some features may not work properly."
+    },
+    "actions": {
+      "exportData": "Export Data",
+      "clearStorage": "Clear Storage",
+      "retry": "Retry",
+      "useSessionStorage": "Use Temporary Storage",
+      "exportRecoverableData": "Export Recoverable Data",
+      "resetStorage": "Reset Storage",
+      "showInstructions": "Show Instructions",
+      "dismiss": "Dismiss"
+    },
+    "confirmClearStorage": "This will delete all your saved forms and settings. Are you sure?",
+    "confirmResetStorage": "This will reset all storage and may recover from corruption. Continue?",
+    "storageUsage": "Storage Usage",
+    "usageLabel": "Using {{used}} of {{total}} storage",
+    "used": "Used",
+    "available": "Available",
+    "total": "Total",
+    "instructions": {
+      "title": "How to Enable Storage",
+      "step1": "Open your browser settings",
+      "step2": "Go to Privacy & Security settings",
+      "step3": "Find 'Site Settings' or 'Content Settings'",
+      "step4": "Enable 'Local Storage' for this site"
+    },
+    "technicalDetails": "Technical Details",
+    "errorType": "Error Type",
+    "context": "Context",
+    "timestamp": "Timestamp",
+    "message": "Message"
+  },
+  "confirmationDialog": {
+    "deleteTitle": "Delete Item",
+    "deleteMessage": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone.",
+    "destructiveWarning": "This action is permanent and cannot be undone.",
+    "confirmTitle": "Confirm Action",
+    "confirmMessage": "Are you sure you want to proceed?",
+    "warningTitle": "Warning",
+    "errorTitle": "Error"
+  }
+}

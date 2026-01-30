@@ -1,0 +1,48 @@
+:root {
+  /* Toast and notification z-index */
+  --z-toast: 1000;
+  --z-overlay: 999;
+  
+  /* Toast colors */
+  --color-success: #10b981;
+  --color-error: #ef4444;
+  --color-warning: #f59e0b;
+  --color-info: #3b82f6;
+  --color-white: #ffffff;
+}
+
+.app {
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.app-header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  padding: var(--space-4);
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  border-left: 1px solid var(--border-color);
+  border-bottom-left-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-md);
+  transition: var(--theme-transition);
+}
+
+.app-header__controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+/* RTL support for app header */
+[dir="rtl"] .app-header {
+  right: auto;
+  left: 0;
+  border-left: none;
+  border-right: 1px solid var(--border-color);
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: var(--border-radius-lg);
+}

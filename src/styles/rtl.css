@@ -1,0 +1,412 @@
+/* RTL (Right-to-Left) Language Support */
+
+/* Global RTL styles */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] body {
+  direction: rtl;
+}
+
+/* Form Editor Layout RTL Support */
+[dir="rtl"] .form-editor {
+  direction: rtl;
+}
+
+[dir="rtl"] .form-editor-layout {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .element-library {
+  border-right: none;
+  border-left: 1px solid var(--border-color);
+}
+
+[dir="rtl"] .property-panel {
+  border-left: none;
+  border-right: 1px solid var(--border-color);
+}
+
+/* Element Library RTL */
+[dir="rtl"] .element-library__search {
+  padding-left: 2.5rem;
+  padding-right: var(--space-md);
+}
+
+[dir="rtl"] .element-library__search-icon {
+  left: auto;
+  right: var(--space-md);
+}
+
+[dir="rtl"] .element-item {
+  text-align: right;
+}
+
+[dir="rtl"] .element-item__icon {
+  margin-left: var(--space-sm);
+  margin-right: 0;
+}
+
+[dir="rtl"] .element-item__content {
+  text-align: right;
+}
+
+/* Form Canvas RTL */
+[dir="rtl"] .form-canvas {
+  direction: rtl;
+}
+
+[dir="rtl"] .form-element {
+  text-align: right;
+}
+
+[dir="rtl"] .form-element__label {
+  text-align: right;
+}
+
+[dir="rtl"] .form-element input,
+[dir="rtl"] .form-element textarea,
+[dir="rtl"] .form-element select {
+  text-align: right;
+  direction: rtl;
+}
+
+[dir="rtl"] .form-element input::placeholder,
+[dir="rtl"] .form-element textarea::placeholder {
+  text-align: right;
+}
+
+/* Property Panel RTL */
+[dir="rtl"] .property-panel__section {
+  text-align: right;
+}
+
+[dir="rtl"] .property-panel__field {
+  text-align: right;
+}
+
+[dir="rtl"] .property-panel__field label {
+  text-align: right;
+}
+
+[dir="rtl"] .property-panel__field input,
+[dir="rtl"] .property-panel__field textarea,
+[dir="rtl"] .property-panel__field select {
+  text-align: right;
+  direction: rtl;
+}
+
+/* Form List RTL */
+[dir="rtl"] .form-list-header {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .form-card {
+  text-align: right;
+}
+
+[dir="rtl"] .form-card__title {
+  text-align: right;
+}
+
+[dir="rtl"] .form-card__meta {
+  text-align: right;
+}
+
+[dir="rtl"] .form-card__actions {
+  flex-direction: row-reverse;
+}
+
+/* Navigation RTL */
+[dir="rtl"] .nav-breadcrumb {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-breadcrumb::before {
+  content: "◀";
+  margin-left: var(--space-xs);
+  margin-right: 0;
+}
+
+/* Buttons and Controls RTL */
+[dir="rtl"] .button-group {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .button--icon-left .button__icon {
+  margin-left: var(--space-xs);
+  margin-right: 0;
+  order: 2;
+}
+
+[dir="rtl"] .button--icon-right .button__icon {
+  margin-right: var(--space-xs);
+  margin-left: 0;
+  order: -1;
+}
+
+/* Dropdown and Menu RTL */
+[dir="rtl"] .dropdown-menu {
+  left: auto;
+  right: 0;
+  text-align: right;
+}
+
+[dir="rtl"] .menu-item {
+  text-align: right;
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .menu-item__icon {
+  margin-left: var(--space-sm);
+  margin-right: 0;
+}
+
+/* Modal RTL */
+[dir="rtl"] .modal-header {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .modal-close {
+  left: var(--space-md);
+  right: auto;
+}
+
+/* Form Elements RTL Specific */
+[dir="rtl"] .checkbox-group,
+[dir="rtl"] .radio-group {
+  text-align: right;
+}
+
+[dir="rtl"] .checkbox-item,
+[dir="rtl"] .radio-item {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+[dir="rtl"] .checkbox-item input,
+[dir="rtl"] .radio-item input {
+  margin-left: var(--space-sm);
+  margin-right: 0;
+}
+
+[dir="rtl"] .validation-error {
+  text-align: right;
+}
+
+[dir="rtl"] .validation-error::before {
+  margin-left: var(--space-xs);
+  margin-right: 0;
+}
+
+/* Drag and Drop RTL */
+[dir="rtl"] .drag-preview {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] .drag-preview__icon {
+  margin-left: var(--space-sm);
+  margin-right: 0;
+}
+
+[dir="rtl"] .drop-zone {
+  text-align: right;
+}
+
+/* Tooltips RTL */
+[dir="rtl"] .tooltip {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] .tooltip--left {
+  transform-origin: right center;
+}
+
+[dir="rtl"] .tooltip--right {
+  transform-origin: left center;
+}
+
+/* Search and Filter RTL */
+[dir="rtl"] .search-input {
+  padding-left: 2.5rem;
+  padding-right: var(--space-md);
+  text-align: right;
+}
+
+[dir="rtl"] .search-icon {
+  left: auto;
+  right: var(--space-md);
+}
+
+[dir="rtl"] .filter-dropdown {
+  left: auto;
+  right: 0;
+}
+
+/* Tabs RTL */
+[dir="rtl"] .tabs {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .tab {
+  text-align: right;
+}
+
+/* Progress and Status RTL */
+[dir="rtl"] .progress-bar {
+  direction: rtl;
+}
+
+[dir="rtl"] .status-badge {
+  text-align: right;
+}
+
+/* Responsive RTL adjustments */
+@media (max-width: 768px) {
+  [dir="rtl"] .mobile-menu {
+    left: auto;
+    right: 0;
+    text-align: right;
+  }
+  
+  [dir="rtl"] .mobile-header {
+    flex-direction: row-reverse;
+  }
+  
+  [dir="rtl"] .mobile-nav-toggle {
+    left: var(--space-md);
+    right: auto;
+  }
+  
+  /* Mobile sidebar RTL adjustments */
+  [dir="rtl"] .left-sidebar {
+    right: 0;
+    left: auto;
+    transform: translateX(100%);
+  }
+  
+  [dir="rtl"] .right-sidebar {
+    left: 0;
+    right: auto;
+    transform: translateX(-100%);
+  }
+  
+  [dir="rtl"] .left-sidebar:not(.collapsed) {
+    transform: translateX(0);
+  }
+  
+  [dir="rtl"] .right-sidebar:not(.collapsed) {
+    transform: translateX(0);
+  }
+  
+  [dir="rtl"] .left-sidebar.collapsed {
+    transform: translateX(100%);
+  }
+  
+  [dir="rtl"] .right-sidebar.collapsed {
+    transform: translateX(-100%);
+  }
+  
+  /* Touch-friendly RTL adjustments */
+  [dir="rtl"] .form-card-actions {
+    flex-direction: row-reverse;
+  }
+  
+  [dir="rtl"] .header-left {
+    align-items: flex-end;
+  }
+  
+  [dir="rtl"] .header-right {
+    justify-content: flex-start;
+  }
+  
+  [dir="rtl"] .filter-controls {
+    flex-direction: row-reverse;
+  }
+  
+  [dir="rtl"] .canvas-actions {
+    flex-direction: row-reverse;
+  }
+}
+
+@media (max-width: 480px) {
+  [dir="rtl"] .form-card-actions {
+    flex-direction: column-reverse;
+  }
+  
+  [dir="rtl"] .header-left {
+    align-items: flex-start;
+  }
+}
+
+/* Logical Properties for Better RTL Support */
+.element-spacing {
+  margin-inline-start: var(--space-md);
+  margin-inline-end: var(--space-md);
+  padding-inline-start: var(--space-sm);
+  padding-inline-end: var(--space-sm);
+}
+
+.border-inline {
+  border-inline-start: 1px solid var(--border-color);
+  border-inline-end: 1px solid var(--border-color);
+}
+
+.text-align-start {
+  text-align: start;
+}
+
+.text-align-end {
+  text-align: end;
+}
+
+/* Focus indicators for RTL */
+[dir="rtl"] .focus-visible {
+  outline-offset: -2px;
+}
+
+/* Animation adjustments for RTL */
+[dir="rtl"] .slide-in-left {
+  animation-name: slide-in-right;
+}
+
+[dir="rtl"] .slide-in-right {
+  animation-name: slide-in-left;
+}
+
+@keyframes slide-in-right {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-in-left {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Print styles for RTL */
+@media print {
+  [dir="rtl"] .print-content {
+    direction: rtl;
+    text-align: right;
+  }
+}
+
+/* High contrast mode RTL adjustments */
+@media (prefers-contrast: high) {
+  [dir="rtl"] .high-contrast-border {
+    border-inline-start: 2px solid;
+    border-inline-end: 2px solid;
+  }
+}

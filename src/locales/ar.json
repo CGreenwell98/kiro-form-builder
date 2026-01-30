@@ -1,0 +1,315 @@
+{
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تحرير",
+    "create": "إنشاء",
+    "search": "بحث",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجح",
+    "retry": "إعادة المحاولة",
+    "submit": "إرسال",
+    "close": "إغلاق"
+  },
+  "formList": {
+    "title": "النماذج",
+    "createForm": "إنشاء نموذج",
+    "createFirstForm": "إنشاء نموذجك الأول",
+    "noForms": "لم يتم العثور على نماذج",
+    "noFormsDescription": "ابدأ بإنشاء نموذجك الأول",
+    "searchPlaceholder": "البحث في النماذج...",
+    "lastModified": "آخر تعديل",
+    "created": "تم الإنشاء",
+    "name": "الاسم",
+    "sortBy": "ترتيب حسب",
+    "elementCount": "{{count}} عنصر",
+    "elementCount_plural": "{{count}} عناصر",
+    "editForm": "تحرير {{name}}",
+    "moreActions": "المزيد من الإجراءات",
+    "duplicate": "نسخ",
+    "confirmDelete": "هل أنت متأكد من حذف '{{name}}'؟",
+    "gridView": "عرض الشبكة",
+    "listView": "عرض القائمة",
+    "status": {
+      "draft": "مسودة",
+      "published": "منشور",
+      "archived": "مؤرشف"
+    }
+  },
+  "formEditor": {
+    "title": "محرر النماذج",
+    "preview": "معاينة",
+    "edit": "تحرير",
+    "editMode": "وضع التحرير",
+    "previewMode": "وضع المعاينة",
+    "previewInModal": "معاينة في نافذة منبثقة",
+    "exitPreview": "إنهاء المعاينة",
+    "build": "بناء",
+    "settings": "الإعدادات",
+    "publish": "نشر",
+    "widgets": "الأدوات",
+    "properties": "الخصائص",
+    "expandProperties": "توسيع الخصائص",
+    "collapseProperties": "طي الخصائص",
+    "untitledForm": "نموذج بدون عنوان",
+    "formNotFound": "لم يتم العثور على النموذج",
+    "saveError": "فشل في حفظ النموذج",
+    "backToForms": "العودة إلى النماذج",
+    "formNamePlaceholder": "أدخل اسم النموذج",
+    "desktopView": "عرض سطح المكتب",
+    "tabletView": "عرض الجهاز اللوحي",
+    "mobileView": "عرض الهاتف المحمول",
+    "toggleSidebar": "تبديل الشريط الجانبي",
+    "unsavedChanges": "لديك تغييرات غير محفوظة. هل أنت متأكد من المغادرة؟",
+    "defaultSuccessMessage": "شكراً لك على إرسالك!",
+    "elementCount": "{{count}} عنصر",
+    "elementCount_plural": "{{count}} عناصر",
+    "clearForm": "مسح النموذج",
+    "confirmClearForm": "هل أنت متأكد من مسح جميع العناصر؟",
+    "formPreview": "معاينة النموذج",
+    "formEditor": "محرر النماذج",
+    "formSubmitted": "تم إرسال النموذج بنجاح",
+    "dropHere": "اسقط العنصر هنا",
+    "searchElements": "البحث في العناصر...",
+    "noElementsFound": "لم يتم العثور على عناصر",
+    "dragHint": "اسحب العناصر إلى لوحة النموذج أو انقر للإضافة",
+    "dragElementLabel": "اسحب عنصر {{element}} إلى النموذج أو انقر للإضافة",
+    "noElementSelected": "لم يتم تحديد عنصر",
+    "selectElementToEdit": "حدد عنصراً لتحرير خصائصه",
+    "selectPlaceholder": "اختر خياراً",
+    "clearSignature": "مسح",
+    "newOption": "الخيار {{number}}",
+    "removeOption": "إزالة الخيار",
+    "addOption": "إضافة خيار",
+    "removeValidationRule": "إزالة قاعدة التحقق",
+    "addValidationRule": "إضافة قاعدة التحقق",
+    "emptyCanvas": {
+      "title": "ابدأ ببناء نموذجك",
+      "description": "أضف عناصر من الشريط الجانبي لإنشاء نموذجك",
+      "dragInstruction": "اسحب العناصر من اللوحة اليسرى أو انقر لإضافتها"
+    },
+    "elements": {
+      "text-field": {
+        "label": "حقل نص",
+        "description": "إدخال نص من سطر واحد",
+        "defaultLabel": "حقل نص",
+        "defaultPlaceholder": "أدخل النص"
+      },
+      "text-area": {
+        "label": "منطقة نص",
+        "description": "إدخال نص متعدد الأسطر",
+        "defaultLabel": "منطقة نص",
+        "defaultPlaceholder": "أدخل رسالتك"
+      },
+      "select": {
+        "label": "قائمة منسدلة",
+        "description": "اختيار من خيارات منسدلة",
+        "defaultLabel": "اختر خياراً",
+        "defaultPlaceholder": "اختر خياراً"
+      },
+      "single-choice": {
+        "label": "أزرار اختيار",
+        "description": "اختيار خيار واحد",
+        "defaultLabel": "اختر واحداً",
+        "defaultPlaceholder": ""
+      },
+      "multiple-choice": {
+        "label": "مربعات اختيار",
+        "description": "اختيار خيارات متعددة",
+        "defaultLabel": "اختر كل ما ينطبق",
+        "defaultPlaceholder": ""
+      },
+      "button": {
+        "label": "زر",
+        "description": "عنصر زر قابل للنقر",
+        "defaultLabel": "انقر هنا",
+        "defaultPlaceholder": ""
+      },
+      "date": {
+        "label": "منتقي التاريخ",
+        "description": "اختيار تاريخ",
+        "defaultLabel": "اختر التاريخ",
+        "defaultPlaceholder": ""
+      },
+      "file": {
+        "label": "رفع ملف",
+        "description": "رفع الملفات",
+        "defaultLabel": "رفع ملف",
+        "defaultPlaceholder": ""
+      },
+      "signature": {
+        "label": "التوقيع",
+        "description": "لوحة التوقيع الرقمي",
+        "defaultLabel": "التوقيع",
+        "defaultPlaceholder": ""
+      },
+      "switch": {
+        "label": "مفتاح",
+        "description": "عنصر تحكم مفتاح",
+        "defaultLabel": "مفتاح",
+        "defaultPlaceholder": ""
+      },
+      "toggle": {
+        "label": "تبديل",
+        "description": "عنصر تحكم تبديل",
+        "defaultLabel": "تبديل",
+        "defaultPlaceholder": ""
+      },
+      "lead-capture": {
+        "label": "التقاط العملاء المحتملين",
+        "description": "التقاط معلومات العملاء المحتملين",
+        "defaultLabel": "التقاط العملاء المحتملين",
+        "defaultPlaceholder": ""
+      },
+      "company": {
+        "label": "الشركة",
+        "description": "حقل اسم الشركة",
+        "defaultLabel": "الشركة",
+        "defaultPlaceholder": "أدخل اسم الشركة"
+      },
+      "job-title": {
+        "label": "المسمى الوظيفي",
+        "description": "حقل المسمى الوظيفي",
+        "defaultLabel": "المسمى الوظيفي",
+        "defaultPlaceholder": "أدخل المسمى الوظيفي"
+      },
+      "mobile-number": {
+        "label": "رقم الهاتف المحمول",
+        "description": "رقم الهاتف المحمول",
+        "defaultLabel": "رقم الهاتف المحمول",
+        "defaultPlaceholder": "أدخل رقم الهاتف المحمول"
+      }
+    },
+    "categories": {
+      "basic": "العناصر الأساسية",
+      "choice": "عناصر الاختيار",
+      "advanced": "العناصر المتقدمة",
+      "business": "عناصر الأعمال"
+    },
+    "sections": {
+      "general": "عام",
+      "styling": "التصميم",
+      "validation": "التحقق"
+    },
+    "properties": {
+      "label": "التسمية",
+      "placeholder": "النص التوضيحي",
+      "required": "مطلوب",
+      "options": "الخيارات",
+      "width": "العرض",
+      "alignment": "المحاذاة",
+      "spacing": "التباعد",
+      "color": "اللون"
+    },
+    "width": {
+      "full": "العرض الكامل",
+      "half": "نصف العرض",
+      "third": "ثلث العرض"
+    },
+    "alignment": {
+      "left": "يسار",
+      "center": "وسط",
+      "right": "يمين"
+    },
+    "spacing": {
+      "compact": "مضغوط",
+      "normal": "عادي",
+      "spacious": "واسع"
+    },
+    "validation": {
+      "required": "مطلوب",
+      "email": "بريد إلكتروني",
+      "phone": "هاتف",
+      "url": "رابط",
+      "minLength": "الحد الأدنى للطول",
+      "maxLength": "الحد الأقصى للطول",
+      "minValue": "الحد الأدنى للقيمة",
+      "maxValue": "الحد الأقصى للقيمة",
+      "regex": "نمط مخصص",
+      "defaultMessage": "هذا الحقل مطلوب",
+      "messagePlaceholder": "أدخل رسالة التحقق",
+      "minLengthPlaceholder": "الحد الأدنى للأحرف",
+      "maxLengthPlaceholder": "الحد الأقصى للأحرف",
+      "minValuePlaceholder": "الحد الأدنى للقيمة",
+      "maxValuePlaceholder": "الحد الأقصى للقيمة",
+      "regexPlaceholder": "نمط التعبير النمطي",
+      "quickPatterns": "الأنماط السريعة",
+      "customMessage": "رسالة خطأ مخصصة",
+      "minLengthLabel": "الحد الأدنى للطول",
+      "maxLengthLabel": "الحد الأقصى للطول",
+      "minValueLabel": "الحد الأدنى للقيمة",
+      "maxValueLabel": "الحد الأقصى للقيمة",
+      "regexLabel": "التعبير النمطي",
+      "regexExamples": "أمثلة: ^[A-Z]{2,3}$ (2-3 أحرف كبيرة)، \\d{4} (4 أرقام)",
+      "messages": {
+        "required": "هذا الحقل مطلوب",
+        "email": "يرجى إدخال عنوان بريد إلكتروني صحيح",
+        "phone": "يرجى إدخال رقم هاتف صحيح",
+        "url": "يرجى إدخال رابط صحيح",
+        "minLength": "يجب أن يكون على الأقل {{value}} أحرف",
+        "maxLength": "يجب ألا يزيد عن {{value}} أحرف",
+        "minValue": "يجب أن يكون على الأقل {{value}}",
+        "maxValue": "يجب ألا يزيد عن {{value}}",
+        "regex": "يرجى إدخال قيمة تطابق النمط المطلوب"
+      },
+      "indicators": {
+        "required": "حقل مطلوب",
+        "email": "تنسيق البريد الإلكتروني مطلوب",
+        "phone": "تنسيق رقم الهاتف",
+        "url": "تنسيق الرابط مطلوب",
+        "minLength": "الحد الأدنى {{value}} أحرف",
+        "maxLength": "الحد الأقصى {{value}} أحرف",
+        "minValue": "الحد الأدنى للقيمة {{value}}",
+        "maxValue": "الحد الأقصى للقيمة {{value}}",
+        "regex": "نمط مخصص مطلوب"
+      },
+      "errors": {
+        "labelRequired": "التسمية مطلوبة",
+        "labelTooLong": "يجب أن تكون التسمية 100 حرف أو أقل",
+        "placeholderTooLong": "يجب أن يكون النص التوضيحي 200 حرف أو أقل",
+        "optionsRequired": "مطلوب خيار واحد على الأقل",
+        "emptyOption": "لا يمكن أن تكون الخيارات فارغة",
+        "duplicateOptions": "يجب أن تكون الخيارات فريدة",
+        "invalidRuleValue": "يجب أن تكون قيمة القاعدة رقماً موجباً",
+        "invalidRegex": "نمط التعبير النمطي غير صحيح"
+      }
+    },
+    "export": {
+      "export": "تصدير",
+      "exportForm": "تصدير النموذج",
+      "noFormToExport": "لا يوجد نموذج متاح للتصدير",
+      "processing": "جاري معالجة التصدير...",
+      "successWithClipboard": "تم تصدير {{format}} بنجاح ونسخه إلى الحافظة!",
+      "unknownError": "حدث خطأ غير معروف أثناء التصدير",
+      "clipboardError": "فشل في النسخ إلى الحافظة",
+      "shareUrlCopied": "تم نسخ الرابط القابل للمشاركة إلى الحافظة!",
+      "shareUrlError": "فشل في إنشاء الرابط القابل للمشاركة",
+      "downloadOptions": "خيارات التحميل",
+      "downloadDescription": "صدّر نموذجك كملف يمكنك حفظه واستخدامه في مكان آخر.",
+      "shareOptions": "خيارات المشاركة",
+      "shareDescription": "أنشئ روابط قابلة للمشاركة يمكن للآخرين استخدامها لعرض أو تحرير نموذجك.",
+      "advancedOptions": "خيارات متقدمة",
+      "advancedDescription": "خيارات تصدير متخصصة للمطورين والمستخدمين المتقدمين.",
+      "exportJson": "تصدير كـ JSON",
+      "jsonDescription": "هيكل النموذج الكامل مع جميع الإعدادات والتصميم وقواعد التحقق.",
+      "exportHtml": "تصدير كـ HTML",
+      "htmlDescription": "ملف HTML مستقل مع التصميم المدمج والتحقق بـ JavaScript.",
+      "shareViewOnly": "مشاركة رابط للقراءة فقط",
+      "viewOnlyDescription": "أنشئ رابطاً يسمح للآخرين بعرض نموذجك دون تحريره.",
+      "shareEditable": "مشاركة رابط قابل للتحرير",
+      "editableDescription": "أنشئ رابطاً يسمح للآخرين بعرض وتحرير نموذجك.",
+      "exportStructureOnly": "تصدير الهيكل فقط",
+      "structureOnlyDescription": "تصدير JSON مع هيكل النموذج فقط، بدون تصميم أو تحقق.",
+      "exportHtmlMinimal": "تصدير HTML (الحد الأدنى)",
+      "htmlMinimalDescription": "تصدير HTML مع التحقق ولكن بدون تصميم مخصص."
+    }
+  },
+  "accessibility": {
+    "skipToContent": "انتقل إلى المحتوى الرئيسي",
+    "dragToReorder": "اسحب لإعادة الترتيب",
+    "selectElement": "حدد العنصر",
+    "deleteElement": "احذف العنصر"
+  }
+}

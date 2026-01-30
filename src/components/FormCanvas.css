@@ -1,0 +1,489 @@
+/* Accessibility Utilities */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.form-canvas-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.canvas-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-md);
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.canvas-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.form-name {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.element-count {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  background-color: var(--bg-secondary);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: 12px;
+}
+
+.canvas-actions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.clear-form-btn {
+  background: none;
+  border: 1px solid var(--error-color);
+  color: var(--error-color);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+}
+
+.clear-form-btn:hover:not(:disabled) {
+  background-color: var(--error-color);
+  color: white;
+}
+
+.clear-form-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.form-canvas {
+  flex: 1;
+  overflow: auto;
+  position: relative;
+  background-color: var(--bg-secondary);
+  padding: var(--space-xl);
+}
+
+.form-canvas.drag-over {
+  background-color: var(--hover-bg);
+}
+
+.form-canvas.preview-mode {
+  background-color: var(--bg-primary);
+}
+
+/* Device-specific canvas styles */
+.form-canvas.device-desktop {
+  padding: var(--space-xl);
+}
+
+.form-canvas.device-tablet {
+  padding: var(--space-lg);
+  background-color: var(--bg-primary);
+  margin-top: 60px; /* Account for full-width toolbar */
+  position: relative;
+  border-radius: 12px;
+  overflow: auto; /* Allow scrolling */
+}
+
+.form-canvas.device-tablet .form-container {
+  max-width: 100%;
+  margin: 0;
+  border-radius: 8px;
+  box-shadow: none;
+  border: 1px solid var(--border-color);
+}
+
+.form-canvas.device-mobile {
+  padding: var(--space-md);
+  background-color: var(--bg-primary);
+  margin-top: 60px; /* Account for full-width toolbar */
+  position: relative;
+  border-radius: 20px;
+  overflow: auto; /* Allow scrolling */
+}
+
+.form-canvas.device-mobile .form-container {
+  max-width: 100%;
+  margin: 0;
+  border-radius: 8px;
+  box-shadow: none;
+  border: 1px solid var(--border-color);
+  padding: var(--space-lg);
+}
+
+/* Device-specific form element styles */
+.form-canvas.device-tablet .form-element,
+.form-canvas.device-mobile .form-element {
+  margin-bottom: var(--space-lg);
+}
+
+.form-canvas.device-tablet .form-element input,
+.form-canvas.device-tablet .form-element select,
+.form-canvas.device-tablet .form-element textarea,
+.form-canvas.device-mobile .form-element input,
+.form-canvas.device-mobile .form-element select,
+.form-canvas.device-mobile .form-element textarea {
+  min-height: 44px;
+  font-size: 16px;
+  padding: var(--space-sm);
+}
+
+.form-canvas.device-mobile .form-element input,
+.form-canvas.device-mobile .form-element select,
+.form-canvas.device-mobile .form-element textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: var(--bg-card);
+  border-radius: 8px;
+  padding: var(--space-xl);
+  box-shadow: 0 2px 8px var(--shadow-color);
+  min-height: 400px;
+}
+
+/* Ensure form container is scrollable in preview mode */
+.form-canvas.preview-mode .form-container {
+  min-height: auto; /* Allow natural height in preview mode */
+}
+
+.form-description {
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.form-description p {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: var(--line-height-base);
+}
+
+.empty-canvas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  text-align: center;
+}
+
+.empty-canvas-content {
+  max-width: 400px;
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: var(--space-lg);
+}
+
+.empty-canvas h3 {
+  color: var(--text-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.empty-canvas p {
+  color: var(--text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.drag-instruction {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.form-elements {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.form-actions {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.success-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  background-color: var(--success-bg, #d4edda);
+  color: var(--success-color, #155724);
+  border: 1px solid var(--success-border, #c3e6cb);
+  border-radius: 6px;
+  padding: var(--space-lg);
+  margin-bottom: var(--space-lg);
+  text-align: center;
+}
+
+.success-icon {
+  font-size: 1.5rem;
+  color: var(--success-color, #28a745);
+}
+
+.success-message p {
+  margin: 0;
+  font-weight: 500;
+}
+
+.preview-form {
+  width: 100%;
+}
+
+.submit-btn {
+  background-color: var(--accent-color);
+  color: var(--primary-color);
+  border: none;
+  padding: var(--space-md) var(--space-xl);
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: var(--warning-color);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.drop-indicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(59, 130, 246, 0.1);
+  border: 2px dashed var(--focus-ring);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.drop-zone {
+  background-color: var(--focus-ring);
+  color: white;
+  padding: var(--space-md) var(--space-lg);
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Keyboard drag and drop indicators */
+.keyboard-drag-indicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(59, 130, 246, 0.1);
+  border: 3px dashed var(--focus-ring);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.keyboard-drop-zone {
+  background-color: var(--focus-ring);
+  color: white;
+  padding: var(--space-lg);
+  border-radius: 8px;
+  text-align: center;
+  max-width: 400px;
+}
+
+.keyboard-drop-instructions {
+  margin-top: var(--space-md);
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+.keyboard-drop-instructions p {
+  margin: var(--space-xs) 0;
+}
+
+.keyboard-instruction {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-top: var(--space-sm);
+  padding: var(--space-sm);
+  background-color: var(--bg-secondary);
+  border-radius: 4px;
+  border-left: 3px solid var(--accent-color);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .form-canvas {
+    padding: var(--space-md);
+  }
+  
+  .form-container {
+    padding: var(--space-lg);
+    margin: 0;
+    border-radius: 0;
+    min-height: calc(100vh - 200px);
+  }
+  
+  .canvas-toolbar {
+    flex-direction: column;
+    gap: var(--space-md);
+    align-items: stretch;
+    padding: var(--space-md);
+  }
+  
+  .canvas-info {
+    justify-content: center;
+    text-align: center;
+  }
+  
+  .canvas-actions {
+    justify-content: center;
+  }
+  
+  /* Touch-friendly drag zones */
+  .drop-indicator {
+    border-width: 3px;
+    border-radius: 12px;
+  }
+  
+  .drop-zone {
+    padding: var(--space-lg) var(--space-md);
+    font-size: 1rem;
+  }
+  
+  .keyboard-drop-zone {
+    padding: var(--space-xl);
+    max-width: none;
+  }
+  
+  /* Enhanced empty state for mobile */
+  .empty-canvas {
+    min-height: 400px;
+    padding: var(--space-xl) var(--space-md);
+  }
+  
+  .empty-icon {
+    font-size: 5rem;
+    margin-bottom: var(--space-xl);
+  }
+  
+  .empty-canvas h3 {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-md);
+  }
+  
+  .empty-canvas p {
+    font-size: 1rem;
+    margin-bottom: var(--space-lg);
+  }
+  
+  .drag-instruction {
+    font-size: 1rem;
+    padding: var(--space-md);
+    background-color: var(--bg-secondary);
+    border-radius: 8px;
+    border-left: 4px solid var(--accent-color);
+  }
+}
+
+@media (max-width: 480px) {
+  .form-canvas {
+    padding: var(--space-sm);
+  }
+  
+  .form-container {
+    padding: var(--space-md);
+  }
+  
+  .canvas-toolbar {
+    padding: var(--space-sm);
+  }
+  
+  .form-name {
+    font-size: 0.875rem;
+  }
+  
+  .element-count {
+    font-size: 0.75rem;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .clear-form-btn,
+  .submit-btn {
+    min-height: var(--touch-target-min);
+    padding: var(--space-md) var(--space-lg);
+    font-size: 1rem;
+  }
+  
+  .drop-indicator {
+    border-width: 4px;
+  }
+  
+  .drop-zone {
+    padding: var(--space-xl);
+    font-size: 1.125rem;
+  }
+}
+
+/* RTL Support */
+[dir="rtl"] .canvas-info {
+  flex-direction: row-reverse;
+}
+
+/* High Contrast Theme */
+[data-theme="high-contrast"] .form-container {
+  border: 2px solid var(--border-color);
+}
+
+[data-theme="high-contrast"] .drop-indicator {
+  border-width: 3px;
+}
+
+/* Accessibility */
+.form-canvas:focus {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: -2px;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .submit-btn,
+  .clear-form-btn {
+    transition: none;
+  }
+}

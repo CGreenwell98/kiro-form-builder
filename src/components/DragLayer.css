@@ -1,0 +1,283 @@
+/* Drag Layer Styles */
+.drag-layer {
+  position: fixed;
+  pointer-events: none;
+  z-index: 100;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.drag-preview {
+  display: flex;
+  align-items: center;
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--bg-primary);
+  border: 2px solid var(--accent-color);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px var(--shadow-color);
+  opacity: 0.95;
+  transform: rotate(-2deg) scale(1.05);
+  transition: none;
+  min-width: 160px;
+  max-width: 280px;
+  backdrop-filter: blur(8px);
+  position: relative;
+}
+
+.drag-preview::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, var(--accent-color), var(--primary-color, var(--accent-color)));
+  border-radius: 10px;
+  z-index: -1;
+  animation: borderGlow 2s infinite;
+}
+
+.drag-preview-icon {
+  margin-right: var(--space-sm);
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.drag-preview-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.drag-preview-label {
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.drag-preview-description {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  opacity: 0.9;
+}
+
+.drag-preview-indicator {
+  margin-left: var(--space-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background-color: var(--accent-color);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.drag-arrow {
+  color: white;
+  font-size: 0.875rem;
+  font-weight: bold;
+  animation: bounce 1s infinite;
+}
+
+@keyframes borderGlow {
+  0%, 100% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(2px);
+  }
+}
+
+/* Enhanced drag feedback for element items */
+.drag-feedback {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: var(--accent-color);
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  animation: pulse 1s infinite;
+}
+
+.drag-indicator {
+  font-weight: bold;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Theme Support */
+[data-theme="dark"] .drag-preview {
+  background-color: var(--bg-secondary);
+  border-color: var(--accent-color);
+}
+
+[data-theme="high-contrast"] .drag-preview {
+  border-width: 3px;
+  box-shadow: 0 6px 16px var(--shadow-color);
+}
+
+/* RTL Support */
+[dir="rtl"] .drag-preview-icon {
+  margin-right: 0;
+  margin-left: var(--space-sm);
+}
+
+/* Accessibility - Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .drag-preview {
+    transform: none;
+    transition: none;
+  }
+  
+  .drag-feedback {
+    animation: none;
+  }
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  .drag-preview {
+    padding: var(--space-md);
+    min-width: 180px;
+    max-width: 320px;
+    font-size: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 12px 32px var(--shadow-color);
+  }
+  
+  .drag-preview-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.75rem;
+  }
+  
+  .drag-preview-label {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  
+  .drag-preview-description {
+    font-size: 0.875rem;
+  }
+  
+  .drag-preview-indicator {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .drag-arrow {
+    font-size: 1rem;
+  }
+  
+  .drag-feedback {
+    width: 28px;
+    height: 28px;
+    font-size: 0.875rem;
+    top: -12px;
+    right: -12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .drag-preview {
+    padding: var(--space-lg);
+    min-width: 160px;
+    max-width: 280px;
+    transform: rotate(-1deg) scale(1.02);
+  }
+  
+  .drag-preview-content {
+    gap: var(--space-xs);
+  }
+}
+
+/* Touch device specific optimizations */
+@media (hover: none) and (pointer: coarse) {
+  .drag-preview {
+    padding: var(--space-lg);
+    border-width: 3px;
+    box-shadow: 0 16px 40px var(--shadow-color);
+    backdrop-filter: blur(12px);
+  }
+  
+  .drag-preview-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 2rem;
+  }
+  
+  .drag-preview-label {
+    font-size: 1.125rem;
+  }
+  
+  .drag-preview-description {
+    font-size: 1rem;
+  }
+  
+  .drag-preview-indicator {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .drag-feedback {
+    width: 32px;
+    height: 32px;
+    font-size: 1rem;
+    animation: touchPulse 1.5s infinite;
+  }
+}
+
+@keyframes touchPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 0.85;
+  }
+}

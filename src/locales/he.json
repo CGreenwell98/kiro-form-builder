@@ -1,0 +1,315 @@
+{
+  "common": {
+    "save": "שמור",
+    "cancel": "בטל",
+    "delete": "מחק",
+    "edit": "ערוך",
+    "create": "צור",
+    "search": "חפש",
+    "loading": "טוען...",
+    "error": "שגיאה",
+    "success": "הצלחה",
+    "retry": "נסה שוב",
+    "submit": "שלח",
+    "close": "סגור"
+  },
+  "formList": {
+    "title": "טפסים",
+    "createForm": "צור טופס",
+    "createFirstForm": "צור את הטופס הראשון שלך",
+    "noForms": "לא נמצאו טפסים",
+    "noFormsDescription": "התחל על ידי יצירת הטופס הראשון שלך",
+    "searchPlaceholder": "חפש טפסים...",
+    "lastModified": "שונה לאחרונה",
+    "created": "נוצר",
+    "name": "שם",
+    "sortBy": "מיין לפי",
+    "elementCount": "{{count}} רכיב",
+    "elementCount_plural": "{{count}} רכיבים",
+    "editForm": "ערוך {{name}}",
+    "moreActions": "פעולות נוספות",
+    "duplicate": "שכפל",
+    "confirmDelete": "האם אתה בטוח שברצונך למחוק את '{{name}}'?",
+    "gridView": "תצוגת רשת",
+    "listView": "תצוגת רשימה",
+    "status": {
+      "draft": "טיוטה",
+      "published": "פורסם",
+      "archived": "בארכיון"
+    }
+  },
+  "formEditor": {
+    "title": "עורך טפסים",
+    "preview": "תצוגה מקדימה",
+    "edit": "ערוך",
+    "editMode": "מצב עריכה",
+    "previewMode": "מצב תצוגה מקדימה",
+    "previewInModal": "תצוגה מקדימה בחלון קופץ",
+    "exitPreview": "צא מתצוגה מקדימה",
+    "build": "בנה",
+    "settings": "הגדרות",
+    "publish": "פרסם",
+    "widgets": "כלים",
+    "properties": "מאפיינים",
+    "expandProperties": "הרחב מאפיינים",
+    "collapseProperties": "כווץ מאפיינים",
+    "untitledForm": "טופס ללא כותרת",
+    "formNotFound": "הטופס לא נמצא",
+    "saveError": "שמירת הטופס נכשלה",
+    "backToForms": "חזור לטפסים",
+    "formNamePlaceholder": "הכנס שם טופס",
+    "desktopView": "תצוגת שולחן עבודה",
+    "tabletView": "תצוגת טאבלט",
+    "mobileView": "תצוגת נייד",
+    "toggleSidebar": "החלף סרגל צד",
+    "unsavedChanges": "יש לך שינויים לא שמורים. האם אתה בטוח שברצונך לעזוב?",
+    "defaultSuccessMessage": "תודה על השליחה!",
+    "elementCount": "{{count}} רכיב",
+    "elementCount_plural": "{{count}} רכיבים",
+    "clearForm": "נקה טופס",
+    "confirmClearForm": "האם אתה בטוח שברצונך לנקות את כל הרכיבים?",
+    "formPreview": "תצוגה מקדימה של הטופס",
+    "formEditor": "עורך הטופס",
+    "formSubmitted": "הטופס נשלח בהצלחה",
+    "dropHere": "שחרר רכיב כאן",
+    "searchElements": "חפש רכיבים...",
+    "noElementsFound": "לא נמצאו רכיבים",
+    "dragHint": "גרור רכיבים ללוח הטופס או לחץ להוספה",
+    "dragElementLabel": "גרור רכיב {{element}} לטופס או לחץ להוספה",
+    "noElementSelected": "לא נבחר רכיב",
+    "selectElementToEdit": "בחר רכיב כדי לערוך את המאפיינים שלו",
+    "selectPlaceholder": "בחר אפשרות",
+    "clearSignature": "נקה",
+    "newOption": "אפשרות {{number}}",
+    "removeOption": "הסר אפשרות",
+    "addOption": "הוסף אפשרות",
+    "removeValidationRule": "הסר כלל אימות",
+    "addValidationRule": "הוסף כלל אימות",
+    "emptyCanvas": {
+      "title": "התחל לבנות את הטופס שלך",
+      "description": "הוסף רכיבים מהסרגל הצדדי כדי ליצור את הטופס שלך",
+      "dragInstruction": "גרור רכיבים מהלוח השמאלי או לחץ להוספתם"
+    },
+    "elements": {
+      "text-field": {
+        "label": "שדה טקסט",
+        "description": "קלט טקסט בשורה אחת",
+        "defaultLabel": "שדה טקסט",
+        "defaultPlaceholder": "הכנס טקסט"
+      },
+      "text-area": {
+        "label": "אזור טקסט",
+        "description": "קלט טקסט מרובה שורות",
+        "defaultLabel": "אזור טקסט",
+        "defaultPlaceholder": "הכנס את ההודעה שלך"
+      },
+      "select": {
+        "label": "רשימה נפתחת",
+        "description": "בחירה מאפשרויות נפתחות",
+        "defaultLabel": "בחר אפשרות",
+        "defaultPlaceholder": "בחר אפשרות"
+      },
+      "single-choice": {
+        "label": "כפתורי בחירה",
+        "description": "בחירת אפשרות אחת",
+        "defaultLabel": "בחר אחד",
+        "defaultPlaceholder": ""
+      },
+      "multiple-choice": {
+        "label": "תיבות סימון",
+        "description": "בחירת אפשרויות מרובות",
+        "defaultLabel": "בחר את כל המתאימים",
+        "defaultPlaceholder": ""
+      },
+      "button": {
+        "label": "כפתור",
+        "description": "רכיב כפתור לחיצה",
+        "defaultLabel": "לחץ כאן",
+        "defaultPlaceholder": ""
+      },
+      "date": {
+        "label": "בוחר תאריך",
+        "description": "בחירת תאריך",
+        "defaultLabel": "בחר תאריך",
+        "defaultPlaceholder": ""
+      },
+      "file": {
+        "label": "העלאת קובץ",
+        "description": "העלאת קבצים",
+        "defaultLabel": "העלה קובץ",
+        "defaultPlaceholder": ""
+      },
+      "signature": {
+        "label": "חתימה",
+        "description": "לוח חתימה דיגיטלית",
+        "defaultLabel": "חתימה",
+        "defaultPlaceholder": ""
+      },
+      "switch": {
+        "label": "מתג",
+        "description": "רכיב בקרת מתג",
+        "defaultLabel": "מתג",
+        "defaultPlaceholder": ""
+      },
+      "toggle": {
+        "label": "החלפה",
+        "description": "רכיב בקרת החלפה",
+        "defaultLabel": "החלפה",
+        "defaultPlaceholder": ""
+      },
+      "lead-capture": {
+        "label": "לכידת לידים",
+        "description": "לכידת מידע לידים",
+        "defaultLabel": "לכידת לידים",
+        "defaultPlaceholder": ""
+      },
+      "company": {
+        "label": "חברה",
+        "description": "שדה שם חברה",
+        "defaultLabel": "חברה",
+        "defaultPlaceholder": "הכנס שם חברה"
+      },
+      "job-title": {
+        "label": "תפקיד",
+        "description": "שדה תפקיד",
+        "defaultLabel": "תפקיד",
+        "defaultPlaceholder": "הכנס תפקיד"
+      },
+      "mobile-number": {
+        "label": "מספר נייד",
+        "description": "מספר טלפון נייד",
+        "defaultLabel": "מספר נייד",
+        "defaultPlaceholder": "הכנס מספר נייד"
+      }
+    },
+    "categories": {
+      "basic": "רכיבים בסיסיים",
+      "choice": "רכיבי בחירה",
+      "advanced": "רכיבים מתקדמים",
+      "business": "רכיבי עסק"
+    },
+    "sections": {
+      "general": "כללי",
+      "styling": "עיצוב",
+      "validation": "אימות"
+    },
+    "properties": {
+      "label": "תווית",
+      "placeholder": "טקסט מקום",
+      "required": "נדרש",
+      "options": "אפשרויות",
+      "width": "רוחב",
+      "alignment": "יישור",
+      "spacing": "ריווח",
+      "color": "צבע"
+    },
+    "width": {
+      "full": "רוחב מלא",
+      "half": "חצי רוחב",
+      "third": "שליש רוחב"
+    },
+    "alignment": {
+      "left": "שמאל",
+      "center": "מרכז",
+      "right": "ימין"
+    },
+    "spacing": {
+      "compact": "דחוס",
+      "normal": "רגיל",
+      "spacious": "רווח"
+    },
+    "validation": {
+      "required": "נדרש",
+      "email": "אימייל",
+      "phone": "טלפון",
+      "url": "קישור",
+      "minLength": "אורך מינימלי",
+      "maxLength": "אורך מקסימלי",
+      "minValue": "ערך מינימלי",
+      "maxValue": "ערך מקסימלי",
+      "regex": "תבנית מותאמת",
+      "defaultMessage": "שדה זה נדרש",
+      "messagePlaceholder": "הכנס הודעת אימות",
+      "minLengthPlaceholder": "תווים מינימליים",
+      "maxLengthPlaceholder": "תווים מקסימליים",
+      "minValuePlaceholder": "ערך מינימלי",
+      "maxValuePlaceholder": "ערך מקסימלי",
+      "regexPlaceholder": "תבנית ביטוי רגולרי",
+      "quickPatterns": "תבניות מהירות",
+      "customMessage": "הודעת שגיאה מותאמת",
+      "minLengthLabel": "אורך מינימלי",
+      "maxLengthLabel": "אורך מקסימלי",
+      "minValueLabel": "ערך מינימלי",
+      "maxValueLabel": "ערך מקסימלי",
+      "regexLabel": "ביטוי רגולרי",
+      "regexExamples": "דוגמאות: ^[A-Z]{2,3}$ (2-3 אותיות גדולות), \\d{4} (4 ספרות)",
+      "messages": {
+        "required": "שדה זה נדרש",
+        "email": "אנא הכנס כתובת אימייל תקינה",
+        "phone": "אנא הכנס מספר טלפון תקין",
+        "url": "אנא הכנס קישור תקין",
+        "minLength": "חייב להיות לפחות {{value}} תווים",
+        "maxLength": "חייב להיות לא יותר מ-{{value}} תווים",
+        "minValue": "חייב להיות לפחות {{value}}",
+        "maxValue": "חייב להיות לא יותר מ-{{value}}",
+        "regex": "אנא הכנס ערך התואם לתבנית הנדרשת"
+      },
+      "indicators": {
+        "required": "שדה נדרש",
+        "email": "פורמט אימייל נדרש",
+        "phone": "פורמט מספר טלפון",
+        "url": "פורמט קישור נדרש",
+        "minLength": "מינימום {{value}} תווים",
+        "maxLength": "מקסימום {{value}} תווים",
+        "minValue": "ערך מינימלי {{value}}",
+        "maxValue": "ערך מקסימלי {{value}}",
+        "regex": "תבנית מותאמת נדרשת"
+      },
+      "errors": {
+        "labelRequired": "תווית נדרשת",
+        "labelTooLong": "התווית חייבת להיות 100 תווים או פחות",
+        "placeholderTooLong": "טקסט המקום חייב להיות 200 תווים או פחות",
+        "optionsRequired": "נדרשת לפחות אפשרות אחת",
+        "emptyOption": "אפשרויות לא יכולות להיות ריקות",
+        "duplicateOptions": "אפשרויות חייבות להיות ייחודיות",
+        "invalidRuleValue": "ערך הכלל חייב להיות מספר חיובי",
+        "invalidRegex": "תבנית ביטוי רגולרי לא תקינה"
+      }
+    },
+    "export": {
+      "export": "ייצא",
+      "exportForm": "ייצא טופס",
+      "noFormToExport": "אין טופס זמין לייצוא",
+      "processing": "מעבד ייצוא...",
+      "successWithClipboard": "{{format}} יוצא בהצלחה והועתק ללוח!",
+      "unknownError": "אירעה שגיאה לא ידועה במהלך הייצוא",
+      "clipboardError": "העתקה ללוח נכשלה",
+      "shareUrlCopied": "קישור לשיתוף הועתק ללוח!",
+      "shareUrlError": "יצירת קישור לשיתוף נכשלה",
+      "downloadOptions": "אפשרויות הורדה",
+      "downloadDescription": "ייצא את הטופס שלך כקובץ שתוכל לשמור ולהשתמש בו במקום אחר.",
+      "shareOptions": "אפשרויות שיתוף",
+      "shareDescription": "צור קישורים לשיתוף שאחרים יכולים להשתמש בהם כדי לצפות או לערוך את הטופס שלך.",
+      "advancedOptions": "אפשרויות מתקדמות",
+      "advancedDescription": "אפשרויות ייצוא מיוחדות למפתחים ומשתמשים מתקדמים.",
+      "exportJson": "ייצא כ-JSON",
+      "jsonDescription": "מבנה טופס מלא עם כל ההגדרות, העיצוב וכללי האימות.",
+      "exportHtml": "ייצא כ-HTML",
+      "htmlDescription": "קובץ HTML עצמאי עם עיצוב מוטמע ואימות JavaScript.",
+      "shareViewOnly": "שתף קישור לקריאה בלבד",
+      "viewOnlyDescription": "צור קישור המאפשר לאחרים לצפות בטופס שלך מבלי לערוך אותו.",
+      "shareEditable": "שתף קישור לעריכה",
+      "editableDescription": "צור קישור המאפשר לאחרים לצפות ולערוך את הטופס שלך.",
+      "exportStructureOnly": "ייצא מבנה בלבד",
+      "structureOnlyDescription": "ייצוא JSON עם מבנה הטופס בלבד, ללא עיצוב או אימות.",
+      "exportHtmlMinimal": "ייצא HTML (מינימלי)",
+      "htmlMinimalDescription": "ייצוא HTML עם אימות אך ללא עיצוב מותאם."
+    }
+  },
+  "accessibility": {
+    "skipToContent": "דלג לתוכן הראשי",
+    "dragToReorder": "גרור כדי לסדר מחדש",
+    "selectElement": "בחר רכיב",
+    "deleteElement": "מחק רכיב"
+  }
+}

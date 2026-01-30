@@ -1,0 +1,592 @@
+/* Comprehensive CSS Theming System for Form Builder */
+
+/* ============================================================================
+   BASE THEME SYSTEM - CSS CUSTOM PROPERTIES
+   ============================================================================ */
+
+:root {
+  /* ========== COLOR SYSTEM ========== */
+  
+  /* Primary Brand Colors */
+  --primary-color: #2d2d2d;
+  --primary-color-light: #4a4a4a;
+  --primary-color-dark: #1a1a1a;
+  --accent-color: #fbbf24;
+  --accent-color-light: #fcd34d;
+  --accent-color-dark: #f59e0b;
+  
+  /* Background Colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8fafc;
+  --bg-tertiary: #f1f5f9;
+  --bg-card: #ffffff;
+  --bg-overlay: rgba(0, 0, 0, 0.5);
+  
+  /* Text Colors */
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --text-tertiary: #94a3b8;
+  --text-muted: #cbd5e1;
+  --text-inverse: #ffffff;
+  
+  /* Interactive States */
+  --hover-bg: #f1f5f9;
+  --hover-bg-secondary: #e2e8f0;
+  --active-bg: #e2e8f0;
+  --focus-ring: #3b82f6;
+  --focus-ring-offset: 2px;
+  
+  /* Border Colors */
+  --border-color: #e2e8f0;
+  --border-color-light: #f1f5f9;
+  --border-color-dark: #cbd5e1;
+  --border-color-focus: var(--focus-ring);
+  
+  /* Status Colors */
+  --success-color: #10b981;
+  --success-color-light: #34d399;
+  --success-color-dark: #059669;
+  --success-bg: #ecfdf5;
+  --success-border: #a7f3d0;
+  
+  --warning-color: #f59e0b;
+  --warning-color-light: #fbbf24;
+  --warning-color-dark: #d97706;
+  --warning-bg: #fffbeb;
+  --warning-border: #fed7aa;
+  
+  --error-color: #ef4444;
+  --error-color-light: #f87171;
+  --error-color-dark: #dc2626;
+  --error-bg: #fef2f2;
+  --error-border: #fecaca;
+  
+  --info-color: #3b82f6;
+  --info-color-light: #60a5fa;
+  --info-color-dark: #2563eb;
+  --info-bg: #eff6ff;
+  --info-border: #bfdbfe;
+  
+  /* Shadow System */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+  
+  /* ========== TYPOGRAPHY SYSTEM ========== */
+  
+  /* Font Families */
+  --font-primary: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  --font-secondary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'SF Mono', 'Monaco', 'Inconsolata', 'Roboto Mono', 'Courier New', monospace;
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  /* Font Sizes */
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 1.5rem;    /* 24px */
+  --font-size-3xl: 1.875rem;  /* 30px */
+  --font-size-4xl: 2.25rem;   /* 36px */
+  --font-size-5xl: 3rem;      /* 48px */
+  
+  /* Line Heights */
+  --line-height-none: 1;
+  --line-height-tight: 1.25;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.625;
+  --line-height-loose: 2;
+  
+  /* Font Weights */
+  --font-weight-thin: 100;
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-weight-black: 900;
+  
+  /* ========== SPACING SYSTEM ========== */
+  
+  /* Base Spacing Scale */
+  --space-0: 0;
+  --space-px: 1px;
+  --space-0-5: 0.125rem;  /* 2px */
+  --space-1: 0.25rem;     /* 4px */
+  --space-1-5: 0.375rem;  /* 6px */
+  --space-2: 0.5rem;      /* 8px */
+  --space-2-5: 0.625rem;  /* 10px */
+  --space-3: 0.75rem;     /* 12px */
+  --space-3-5: 0.875rem;  /* 14px */
+  --space-4: 1rem;        /* 16px */
+  --space-5: 1.25rem;     /* 20px */
+  --space-6: 1.5rem;      /* 24px */
+  --space-7: 1.75rem;     /* 28px */
+  --space-8: 2rem;        /* 32px */
+  --space-9: 2.25rem;     /* 36px */
+  --space-10: 2.5rem;     /* 40px */
+  --space-11: 2.75rem;    /* 44px */
+  --space-12: 3rem;       /* 48px */
+  --space-14: 3.5rem;     /* 56px */
+  --space-16: 4rem;       /* 64px */
+  --space-20: 5rem;       /* 80px */
+  --space-24: 6rem;       /* 96px */
+  --space-28: 7rem;       /* 112px */
+  --space-32: 8rem;       /* 128px */
+  
+  /* Legacy Spacing (for backward compatibility) */
+  --space-xs: var(--space-1);
+  --space-sm: var(--space-2);
+  --space-md: var(--space-4);
+  --space-lg: var(--space-6);
+  --space-xl: var(--space-8);
+  --space-2xl: var(--space-12);
+  --space-3xl: var(--space-16);
+  
+  /* ========== COMPONENT SIZING ========== */
+  
+  /* Component Heights */
+  --component-height-xs: 1.5rem;   /* 24px */
+  --component-height-sm: 2rem;     /* 32px */
+  --component-height-md: 2.5rem;   /* 40px */
+  --component-height-lg: 3rem;     /* 48px */
+  --component-height-xl: 3.5rem;   /* 56px */
+  
+  /* Layout Dimensions */
+  --header-height: 4rem;           /* 64px */
+  --sidebar-width: 18rem;          /* 288px */
+  --sidebar-width-collapsed: 3rem; /* 48px */
+  --content-max-width: 80rem;      /* 1280px */
+  --form-max-width: 42rem;         /* 672px */
+  
+  /* Border Radius */
+  --border-radius-none: 0;
+  --border-radius-sm: 0.125rem;    /* 2px */
+  --border-radius-base: 0.25rem;   /* 4px */
+  --border-radius-md: 0.375rem;    /* 6px */
+  --border-radius-lg: 0.5rem;      /* 8px */
+  --border-radius-xl: 0.75rem;     /* 12px */
+  --border-radius-2xl: 1rem;       /* 16px */
+  --border-radius-3xl: 1.5rem;     /* 24px */
+  --border-radius-full: 9999px;
+  
+  /* ========== RESPONSIVE BREAKPOINTS ========== */
+  
+  --breakpoint-xs: 475px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+  
+  /* ========== ANIMATION & TRANSITIONS ========== */
+  
+  /* Transition Durations */
+  --transition-duration-75: 75ms;
+  --transition-duration-100: 100ms;
+  --transition-duration-150: 150ms;
+  --transition-duration-200: 200ms;
+  --transition-duration-300: 300ms;
+  --transition-duration-500: 500ms;
+  --transition-duration-700: 700ms;
+  --transition-duration-1000: 1000ms;
+  
+  /* Transition Timing Functions */
+  --transition-timing-linear: linear;
+  --transition-timing-in: cubic-bezier(0.4, 0, 1, 1);
+  --transition-timing-out: cubic-bezier(0, 0, 0.2, 1);
+  --transition-timing-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Common Transitions */
+  --transition-all: all var(--transition-duration-150) var(--transition-timing-in-out);
+  --transition-colors: color var(--transition-duration-150) var(--transition-timing-in-out),
+                       background-color var(--transition-duration-150) var(--transition-timing-in-out),
+                       border-color var(--transition-duration-150) var(--transition-timing-in-out);
+  --transition-opacity: opacity var(--transition-duration-150) var(--transition-timing-in-out);
+  --transition-shadow: box-shadow var(--transition-duration-150) var(--transition-timing-in-out);
+  --transition-transform: transform var(--transition-duration-150) var(--transition-timing-in-out);
+  
+  /* ========== Z-INDEX SYSTEM ========== */
+  
+  --z-index-hide: -1;
+  --z-index-auto: auto;
+  --z-index-base: 0;
+  --z-index-docked: 10;
+  --z-index-dropdown: 1000;
+  --z-index-sticky: 1020;
+  --z-index-banner: 1030;
+  --z-index-overlay: 1040;
+  --z-index-modal: 1050;
+  --z-index-popover: 1060;
+  --z-index-tooltip: 1070;
+  --z-index-toast: 1080;
+  
+  /* ========== ACCESSIBILITY ========== */
+  
+  /* Focus Ring */
+  --focus-ring-width: 2px;
+  --focus-ring-offset-width: 2px;
+  --focus-ring-color: var(--focus-ring);
+  
+  /* Touch Targets */
+  --touch-target-min: 44px;
+  --touch-spacing: 1.25rem;
+  
+  /* ========== THEME TRANSITION ========== */
+  
+  /* Enable smooth theme transitions */
+  --theme-transition: background-color var(--transition-duration-300) var(--transition-timing-in-out),
+                      color var(--transition-duration-300) var(--transition-timing-in-out),
+                      border-color var(--transition-duration-300) var(--transition-timing-in-out),
+                      box-shadow var(--transition-duration-300) var(--transition-timing-in-out);
+}
+
+/* ============================================================================
+   DARK THEME
+   ============================================================================ */
+
+[data-theme="dark"] {
+  /* Primary Brand Colors */
+  --primary-color: #1e293b;
+  --primary-color-light: #334155;
+  --primary-color-dark: #0f172a;
+  --accent-color: #fbbf24;
+  --accent-color-light: #fcd34d;
+  --accent-color-dark: #f59e0b;
+  
+  /* Background Colors */
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+  --bg-card: #1e293b;
+  --bg-overlay: rgba(0, 0, 0, 0.8);
+  
+  /* Text Colors */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-tertiary: #94a3b8;
+  --text-muted: #64748b;
+  --text-inverse: #0f172a;
+  
+  /* Interactive States */
+  --hover-bg: #334155;
+  --hover-bg-secondary: #475569;
+  --active-bg: #475569;
+  --focus-ring: #60a5fa;
+  
+  /* Border Colors */
+  --border-color: #334155;
+  --border-color-light: #475569;
+  --border-color-dark: #1e293b;
+  --border-color-focus: var(--focus-ring);
+  
+  /* Status Colors */
+  --success-color: #22c55e;
+  --success-color-light: #4ade80;
+  --success-color-dark: #16a34a;
+  --success-bg: #0f2419;
+  --success-border: #166534;
+  
+  --warning-color: #fbbf24;
+  --warning-color-light: #fcd34d;
+  --warning-color-dark: #f59e0b;
+  --warning-bg: #2d1b0f;
+  --warning-border: #92400e;
+  
+  --error-color: #f87171;
+  --error-color-light: #fca5a5;
+  --error-color-dark: #ef4444;
+  --error-bg: #2d1b1b;
+  --error-border: #991b1b;
+  
+  --info-color: #60a5fa;
+  --info-color-light: #93c5fd;
+  --info-color-dark: #3b82f6;
+  --info-bg: #1e2a3a;
+  --info-border: #1e40af;
+  
+  /* Shadow System - Enhanced for dark theme */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.4), 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+  --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* ============================================================================
+   HIGH CONTRAST THEME (WCAG AAA Compliant)
+   ============================================================================ */
+
+[data-theme="high-contrast"] {
+  /* Primary Brand Colors - Maximum contrast */
+  --primary-color: #000000;
+  --primary-color-light: #333333;
+  --primary-color-dark: #000000;
+  --accent-color: #0066cc;
+  --accent-color-light: #3399ff;
+  --accent-color-dark: #004499;
+  
+  /* Background Colors - Pure contrast */
+  --bg-primary: #ffffff;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f0f0f0;
+  --bg-card: #ffffff;
+  --bg-overlay: rgba(0, 0, 0, 0.9);
+  
+  /* Text Colors - Maximum contrast */
+  --text-primary: #000000;
+  --text-secondary: #000000;
+  --text-tertiary: #333333;
+  --text-muted: #666666;
+  --text-inverse: #ffffff;
+  
+  /* Interactive States - High contrast */
+  --hover-bg: #e6e6e6;
+  --hover-bg-secondary: #cccccc;
+  --active-bg: #cccccc;
+  --focus-ring: #ff0000;
+  --focus-ring-offset: 3px;
+  
+  /* Border Colors - Strong borders */
+  --border-color: #000000;
+  --border-color-light: #333333;
+  --border-color-dark: #000000;
+  --border-color-focus: var(--focus-ring);
+  
+  /* Status Colors - High contrast variants */
+  --success-color: #006600;
+  --success-color-light: #009900;
+  --success-color-dark: #004400;
+  --success-bg: #ffffff;
+  --success-border: #006600;
+  
+  --warning-color: #cc6600;
+  --warning-color-light: #ff8800;
+  --warning-color-dark: #994400;
+  --warning-bg: #ffffff;
+  --warning-border: #cc6600;
+  
+  --error-color: #cc0000;
+  --error-color-light: #ff0000;
+  --error-color-dark: #990000;
+  --error-bg: #ffffff;
+  --error-border: #cc0000;
+  
+  --info-color: #0066cc;
+  --info-color-light: #3399ff;
+  --info-color-dark: #004499;
+  --info-bg: #ffffff;
+  --info-border: #0066cc;
+  
+  /* Shadow System - Strong shadows for definition */
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.8);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.8), 0 1px 2px 0 rgba(0, 0, 0, 0.6);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.8), 0 2px 4px -1px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.8), 0 4px 6px -2px rgba(0, 0, 0, 0.6);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.8), 0 10px 10px -5px rgba(0, 0, 0, 0.4);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.9);
+  --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.6);
+  
+  /* Enhanced focus indicators */
+  --focus-ring-width: 3px;
+  --focus-ring-offset-width: 3px;
+  
+  /* Larger touch targets */
+  --component-height-xs: 2rem;     /* 32px */
+  --component-height-sm: 2.5rem;   /* 40px */
+  --component-height-md: 3rem;     /* 48px */
+  --component-height-lg: 3.5rem;   /* 56px */
+  --component-height-xl: 4rem;     /* 64px */
+  
+  /* Increased line heights for readability */
+  --line-height-normal: 1.6;
+  --line-height-relaxed: 1.75;
+  --line-height-loose: 2.25;
+}
+
+/* ============================================================================
+   THEME TRANSITION ANIMATIONS
+   ============================================================================ */
+
+/* Apply smooth transitions to all themed elements */
+*,
+*::before,
+*::after {
+  transition: var(--theme-transition);
+}
+
+/* Disable transitions during theme switching to prevent flash */
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after {
+  transition: none !important;
+}
+
+/* Theme switch animation */
+@keyframes theme-fade-in {
+  from {
+    opacity: 0.8;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.theme-transition-enter {
+  animation: theme-fade-in var(--transition-duration-300) var(--transition-timing-out);
+}
+
+/* ============================================================================
+   RESPONSIVE THEME ADJUSTMENTS
+   ============================================================================ */
+
+/* Mobile theme adjustments */
+@media (max-width: 768px) {
+  :root {
+    --sidebar-width: 100vw;
+    --sidebar-width-collapsed: 0;
+    --header-height: 3.5rem; /* 56px */
+    --component-height-md: 3rem; /* 48px - larger for touch */
+  }
+  
+  [data-theme="high-contrast"] {
+    --component-height-md: 3.5rem; /* 56px - even larger for accessibility */
+  }
+}
+
+/* Tablet theme adjustments */
+@media (min-width: 769px) and (max-width: 1024px) {
+  :root {
+    --sidebar-width: 20rem; /* 320px */
+  }
+}
+
+/* ============================================================================
+   PRINT THEME
+   ============================================================================ */
+
+@media print {
+  :root {
+    --bg-primary: #ffffff !important;
+    --bg-secondary: #ffffff !important;
+    --bg-card: #ffffff !important;
+    --text-primary: #000000 !important;
+    --text-secondary: #000000 !important;
+    --border-color: #000000 !important;
+    --shadow-xs: none !important;
+    --shadow-sm: none !important;
+    --shadow-md: none !important;
+    --shadow-lg: none !important;
+    --shadow-xl: none !important;
+    --shadow-2xl: none !important;
+  }
+}
+
+/* ============================================================================
+   REDUCED MOTION PREFERENCES
+   ============================================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  
+  .theme-transition-enter {
+    animation: none;
+  }
+}
+
+/* ============================================================================
+   SYSTEM PREFERENCE SUPPORT
+   ============================================================================ */
+
+/* Respect system dark mode preference when no theme is explicitly set */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --bg-primary: #0f172a;
+    --bg-secondary: #1e293b;
+    --bg-card: #1e293b;
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --border-color: #334155;
+  }
+}
+
+/* Respect system high contrast preference */
+@media (prefers-contrast: high) {
+  :root:not([data-theme]) {
+    --border-color: #000000;
+    --text-primary: #000000;
+    --bg-primary: #ffffff;
+    --focus-ring-width: 3px;
+  }
+}
+
+/* ============================================================================
+   THEME CONSISTENCY UTILITIES
+   ============================================================================ */
+
+/* Ensure all interactive elements use theme colors */
+button,
+input,
+select,
+textarea,
+[role="button"],
+[role="tab"],
+[role="menuitem"] {
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+button:hover,
+[role="button"]:hover {
+  background-color: var(--hover-bg);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset-width);
+}
+
+/* Status message consistency */
+.success {
+  color: var(--success-color);
+  background-color: var(--success-bg);
+  border-color: var(--success-border);
+}
+
+.warning {
+  color: var(--warning-color);
+  background-color: var(--warning-bg);
+  border-color: var(--warning-border);
+}
+
+.error {
+  color: var(--error-color);
+  background-color: var(--error-bg);
+  border-color: var(--error-border);
+}
+
+.info {
+  color: var(--info-color);
+  background-color: var(--info-bg);
+  border-color: var(--info-border);
+}
